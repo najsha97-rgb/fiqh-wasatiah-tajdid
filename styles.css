@@ -1980,22 +1980,90 @@
 
   /* Secondary Tabs */
   .panel-header {
+    position: relative;
+    overflow: hidden;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: flex-end;
     gap: 1rem;
     margin-bottom: 1.2rem;
-    padding: 0.95rem 1.2rem;
+    padding: 1.15rem 1.35rem;
     border-radius: 14px;
     border: 1px solid var(--border);
-    background: color-mix(in srgb, var(--surface) 80%, transparent);
-    backdrop-filter: blur(8px);
+    border-inline-start: 3px solid var(--gold);
+    background: var(--surface);
     box-shadow: var(--shadow-sm);
   }
-  .panel-header > * { min-width: 0; max-width: 100%; }
-  .panel-header h2 { margin: 0 0 0.25rem; font-family: 'Amiri', Georgia, serif; font-size: 1.55rem; color: var(--text); }
-  .panel-desc { margin: 0; color: var(--text-muted); font-size: 0.92rem; font-weight: 500; max-width: 760px; }
+  .panel-header > * { position: relative; z-index: 2; min-width: 0; max-width: 100%; }
+  .panel-header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image: url('./images/section-bukhari-masjid.jpg');
+    background-image: image-set(
+      url('./images/section-bukhari-masjid.webp') type('image/webp') 1x,
+      url('./images/section-bukhari-masjid.jpg') type('image/jpeg') 1x
+    );
+    background-size: cover;
+    background-position: center 44%;
+    background-repeat: no-repeat;
+  }
+  .panel-header::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(
+      98deg,
+      rgba(255, 253, 248, 0.92) 0%,
+      rgba(255, 253, 248, 0.74) 52%,
+      rgba(255, 253, 248, 0.36) 100%
+    );
+  }
+  :root[data-theme="sepia"] .panel-header::after {
+    background: linear-gradient(
+      98deg,
+      rgba(251, 245, 231, 0.92) 0%,
+      rgba(251, 245, 231, 0.76) 52%,
+      rgba(251, 245, 231, 0.38) 100%
+    );
+  }
+  :root[data-theme="dark"] .panel-header::before {
+    filter: brightness(0.86) saturate(1.06);
+  }
+  :root[data-theme="dark"] .panel-header::after {
+    background: linear-gradient(
+      98deg,
+      rgba(19, 14, 32, 0.92) 0%,
+      rgba(24, 18, 40, 0.80) 52%,
+      rgba(24, 18, 40, 0.54) 100%
+    );
+  }
+  :root[data-theme="dark"] .panel-header :is(h2, .panel-desc) {
+    text-shadow: 0 2px 10px rgba(10, 6, 20, 0.85);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]):not([data-theme="sepia"]) .panel-header::before {
+      filter: brightness(0.86) saturate(1.06);
+    }
+    :root:not([data-theme="light"]):not([data-theme="sepia"]) .panel-header::after {
+      background: linear-gradient(
+        98deg,
+        rgba(19, 14, 32, 0.92) 0%,
+        rgba(24, 18, 40, 0.80) 52%,
+        rgba(24, 18, 40, 0.54) 100%
+      );
+    }
+    :root:not([data-theme="light"]):not([data-theme="sepia"]) .panel-header :is(h2, .panel-desc) {
+      text-shadow: 0 2px 10px rgba(10, 6, 20, 0.85);
+    }
+  }
+  .panel-header h2 { margin: 0 0 0.25rem; font-family: 'Amiri', Georgia, serif; font-size: 1.55rem; color: var(--text); max-width: min(100%, 66ch); }
+  .panel-desc { margin: 0; color: var(--text-muted); font-size: 0.92rem; font-weight: 500; max-width: min(100%, 66ch); }
   .filter-controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; max-width: 100%; min-width: 0; }
   .filter-controls .filter-select, .filter-controls .filter-input { width: 100%; }
   .panel-footer-nav {
@@ -3823,8 +3891,17 @@
     .reader-article { padding: 1.15rem 1rem; }
   }
 
+  @media (forced-colors: active) {
+    .panel-header::before,
+    .panel-header::after {
+      display: none !important;
+    }
+  }
+
   @media print {
     body::before,
+    .panel-header::before,
+    .panel-header::after,
     .install-strip, .topbar, .music-strip, .hero-wrap, .reader-toolbar, .ar-voice-bar, .reader-sidebar, .reader-rail-ambient, .rail-motion-toggle, .reader-nav-footer, .app-footer, .scroll-read-line {
       display: none !important;
     }

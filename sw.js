@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fiqh-wasatiyyah-v1';
+const CACHE_NAME = 'fiqh-wasatiyyah-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -11,6 +11,8 @@ const CORE_ASSETS = [
   './icons/maskable-512.png',
   './images/hero-bg.jpg',
   './images/hero-bg-dark.jpg',
+  './images/section-bukhari-masjid.jpg',
+  './images/section-bukhari-masjid.webp',
   './images/sidebar-aura-dark.svg',
   './images/sidebar-aura-light.svg',
   './images/sidebar-shamsah-aura.svg',
