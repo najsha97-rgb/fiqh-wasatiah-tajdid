@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCFBF7"/>
+      <stop offset="100%" stop-color="#F3EDE0"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E4739"/>
+      <stop offset="100%" stop-color="#176A54"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="16" fill="url(#bgGrad)"/>
+  <rect x="14" y="14" width="932" height="592" rx="12" fill="none" stroke="#C9B387" stroke-width="1.5" stroke-opacity="0.7"/>
+  <rect x="14" y="14" width="932" height="130" rx="12" fill="url(#headGrad)"/>
+  <text x="42" y="45" font-family="system-ui, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#F3D38A" letter-spacing="1.2">BAB 7 · KONSEP TAJDID</text>
+  <text x="42" y="79" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#FFFFFF">Tajdid Agama: Menghidupkan Kefahaman, Iman &amp; Amal</text>
+  <text x="42" y="108" font-family="system-ui, Segoe UI, sans-serif" font-size="13" fill="#DCEEE8">Membezakan tajdid Islam daripada bid‘ah dan pembaratan menerusi hadis pembaharuan setiap 100 tahun.</text>
+  <text x="918" y="46" text-anchor="end" font-family="Amiri, Traditional Arabic, serif" font-size="19" font-weight="700" fill="#F5D78E">مَفْهُومُ التَّجْدِيدِ وَضَوَابِطُهُ الشَّرْعِيَّةُ</text>
+    <g>
+    <rect x="42.0" y="165.0" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="42.0" y="165.0" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="60.0" y="191.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">QURAN &amp; SUNNAH</text>
+    <text x="60.0" y="215.0" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Meningkat dari Baik ke Lebih Baik</text>
+    <text x="60.0" y="241.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="60.0" dy="0">Al-Quran menyuruh perubahan ke arah ‘allatī hiya</tspan><tspan x="60.0" dy="19">aqwam’ dan hadis menegaskan kebangkitan mujaddid</tspan><tspan x="60.0" dy="19">pada setiap penghujung seratus tahun.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="165.0" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="490.0" y="165.0" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="508.0" y="191.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">SIAPA MUJADDID?</text>
+    <text x="508.0" y="215.0" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Individu, Jemaah &amp; Institusi Ilmu</text>
+    <text x="508.0" y="241.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="508.0" dy="0">Tajdid boleh digalas oleh ulama, gerakan islah,</tspan><tspan x="508.0" dy="19">madrasah pemikiran dan seluruh umat yang</tspan><tspan x="508.0" dy="19">menyaring serta melahirkan pembaharu.</tspan></text>
+  </g>
+  <g>
+    <rect x="42.0" y="367.5" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="42.0" y="367.5" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="60.0" y="393.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">HAKIKAT TAJDID</text>
+    <text x="60.0" y="417.5" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Mengekalkan Teras, Memulihkan Seri</text>
+    <text x="60.0" y="443.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="60.0" dy="0">Seperti membaik pulih bangunan bersejarah: asas</tspan><tspan x="60.0" dy="19">dan seni binanya dikekalkan, sambil membuang</tspan><tspan x="60.0" dy="19">debu kekeliruan dan menambah kemudahan.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="367.5" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="490.0" y="367.5" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="508.0" y="393.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">TAJDID IMAN &amp; TASAWUF</text>
+    <text x="508.0" y="417.5" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Tasawuf Rabbani yang Positif</text>
+    <text x="508.0" y="443.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="508.0" dy="0">Menggabungkan ketulusan hati (ṣidq ma‘a al-Ḥaqq)</tspan><tspan x="508.0" dy="19">dan akhlak mulia sesama insan, serta menolak</tspan><tspan x="508.0" dy="19">tasawuf pasif yang meninggalkan amal.</tspan></text>
+  </g>
+  <line x1="42" y1="572" x2="918" y2="572" stroke="#D9CEB8" stroke-width="1"/>
+  <text x="42" y="593" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#5A635E">Kitab Fiqh al-Wasaṭiyyah wa al-Tajdīd · Karya Prof. Dr. Yūsuf al-Qaraḍāwī rahimahullah</text>
+  <text x="918" y="593" text-anchor="end" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#135D4B">Web-PWA · @Nagieb.SY</text>
+</svg>

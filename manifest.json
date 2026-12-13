@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Fiqh al-Wasaṭiyyah wa al-Tajdīd · فِقْهُ الْوَسَطِيَّةِ وَالتَّجْدِيدِ",
+  "short_name": "Fiqh Wasatiah",
+  "description": "Aplikasi Web Progresif (PWA) dwibahasa Arab-Melayu bagi kitab Fiqh al-Wasaṭiyyah al-Islāmiyyah wa al-Tajdīd: Ma‘ālim wa Manārāt karya Prof. Dr. Yūsuf al-Qaraḍāwī rahimahullah (211 halaman).",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "dir": "ltr",
+  "background_color": "#FCFBF7",
+  "theme_color": "#135D4B",
+  "lang": "ms",
+  "categories": ["books", "education"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Galeri Infografik & Kulit", "short_name": "Infografik", "url": "./?tab=infographic", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Mutiara Kata Dwibahasa", "short_name": "Mutiara Kata", "url": "./?tab=quotes", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Kuiz Kefahaman", "short_name": "Kuiz", "url": "./?tab=quiz", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

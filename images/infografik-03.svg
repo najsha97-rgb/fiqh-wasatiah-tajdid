@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCFBF7"/>
+      <stop offset="100%" stop-color="#F3EDE0"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E4739"/>
+      <stop offset="100%" stop-color="#176A54"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="16" fill="url(#bgGrad)"/>
+  <rect x="14" y="14" width="932" height="592" rx="12" fill="none" stroke="#C9B387" stroke-width="1.5" stroke-opacity="0.7"/>
+  <rect x="14" y="14" width="932" height="130" rx="12" fill="url(#headGrad)"/>
+  <text x="42" y="45" font-family="system-ui, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#F3D38A" letter-spacing="1.2">BAB 2 · EMPAT DIMENSI WASATIAH</text>
+  <text x="42" y="79" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#FFFFFF">Manifestasi Wasatiah dalam Akidah, Ibadah, Akhlak &amp; Syariat</text>
+  <text x="42" y="108" font-family="system-ui, Segoe UI, sans-serif" font-size="13" fill="#DCEEE8">Bagaimana Islam berdiri tegak di tengah-tengah antara ateisme dan khurafat, serta antara kerahiban dan materialisme.</text>
+  <text x="918" y="46" text-anchor="end" font-family="Amiri, Traditional Arabic, serif" font-size="19" font-weight="700" fill="#F5D78E">مَظَاهِرُ الْوَسَطِيَّةِ فِي الِاعْتِقَادِ وَالْعِبَادَةِ وَالتَّشْرِيعِ</text>
+    <g>
+    <rect x="42.0" y="165.0" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="42.0" y="165.0" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="60.0" y="191.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">1. AKIDAH (AL-I‘TIQĀD)</text>
+    <text x="60.0" y="215.0" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Tauhid Antara Dua Kesesatan</text>
+    <text x="60.0" y="241.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="60.0" dy="0">Menolak golongan penafi Tuhan (mulḥid) dan</tspan><tspan x="60.0" dy="19">penyekutuan syirik, serta meletakkan nabi sebagai</tspan><tspan x="60.0" dy="19">rasul manusia pilihan, bukan tuhan atau pendusta.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="165.0" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="490.0" y="165.0" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="508.0" y="191.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">2. IBADAH &amp; SYIAR</text>
+    <text x="508.0" y="215.0" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Bekerja &amp; Beribadah Seimbang</text>
+    <text x="508.0" y="241.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="508.0" dy="0">Tiada kerahiban yang memutuskan kehidupan;</tspan><tspan x="508.0" dy="19">setiap pekerjaan halal yang disertai niat ikhlas</tspan><tspan x="508.0" dy="19">menjadi ibadah yang diredai Allah SWT.</tspan></text>
+  </g>
+  <g>
+    <rect x="42.0" y="367.5" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="42.0" y="367.5" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="60.0" y="393.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">3. AKHLAK &amp; INSAN</text>
+    <text x="60.0" y="417.5" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Jasmani, Akal &amp; Rohani</text>
+    <text x="60.0" y="443.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="60.0" dy="0">Mengiktiraf manusia sebagai gabungan tanah dan</tspan><tspan x="60.0" dy="19">tiupan roh; memenuhi keperluan fitrah dalam batas</tspan><tspan x="60.0" dy="19">halal tanpa membunuh syahwat.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="367.5" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="490.0" y="367.5" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="508.0" y="393.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">4. SYARIAT &amp; UNDANG-UNDANG</text>
+    <text x="508.0" y="417.5" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Halal Luas, Haram Terbatas</text>
+    <text x="508.0" y="443.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="508.0" dy="0">Meluaskan ruang kemaafan, menjaga maruah</tspan><tspan x="508.0" dy="19">keluarga tanpa membebankan, dan mengimbangi</tspan><tspan x="508.0" dy="19">hak individu dengan maslahat jemaah.</tspan></text>
+  </g>
+  <line x1="42" y1="572" x2="918" y2="572" stroke="#D9CEB8" stroke-width="1"/>
+  <text x="42" y="593" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#5A635E">Kitab Fiqh al-Wasaṭiyyah wa al-Tajdīd · Karya Prof. Dr. Yūsuf al-Qaraḍāwī rahimahullah</text>
+  <text x="918" y="593" text-anchor="end" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#135D4B">Web-PWA · @Nagieb.SY</text>
+</svg>
