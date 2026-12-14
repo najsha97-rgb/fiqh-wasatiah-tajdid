@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fiqh-wasatiyyah-v4';
+const CACHE_NAME = 'fiqh-wasatiyyah-v4-tts3';
 const CORE_ASSETS = [
   './',
   './index.html',
