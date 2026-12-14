@@ -12,3 +12,9 @@ Portal_Clean.jpg
 PELAN_INDUK_DWIBAHASA_7_BUKU.md
 .DS_Store
 Thumbs.db
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+.wrangler/
+node_modules/
