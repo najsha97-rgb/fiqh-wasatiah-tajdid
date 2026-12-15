@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fiqh-wasatiyyah-v4-tts5';
+const CACHE_NAME = 'fiqh-wasatiyyah-v4-r2';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -51,6 +51,7 @@ self.addEventListener('fetch', (event) => {
   if (event.request.headers.has('range') || /\.mp3(\?|$)/i.test(event.request.url)) return;
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
+  if (url.origin !== self.location.origin) return;
   if (url.pathname.startsWith('/api/')) return;
   const isCoreTextAsset = url.origin === self.location.origin && (
     url.pathname.endsWith('/') ||
