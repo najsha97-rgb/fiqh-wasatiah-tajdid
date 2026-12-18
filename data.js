@@ -235,7 +235,7 @@ window.FIQH_WASATIYYAH_DATA = {
       "author": "Prof. Dr. Yūsuf al-Qaraḍāwī rahimahullah",
       "pageRange": "hlm. 1–18",
       "chapterSummary": {
-        "overview": "Mukadimah dan Tamhid kitab *Fiqh al-Wasaṭiyyah al-Islāmiyyah wa al-Tajdīd* menghimpunkan asas-asas al-Quran dan al-Sunnah serta petunjuk para sahabat dan tabi‘in tentang keseimbangan, kesederhanaan, dan keadilan, di samping merakamkan latar penubuhan Pusat al-Qaraḍāwī bagi Wasatiah Islam dan Tajdid di Doha serta perjalanan intelektual pengarang dalam mendokong manhaj wasatiah sejak kitab *al-Ḥalāl wa al-Ḥarām fī al-Islām* hingga Kebangkitan Islam kontemporari.",
+        "overview": "Mukadimah dan Tamhid buku *Fiqh al-Wasaṭiyyah al-Islāmiyyah wa al-Tajdīd* menghimpunkan asas-asas al-Quran dan al-Sunnah serta petunjuk para sahabat dan tabi‘in tentang keseimbangan, kesederhanaan, dan keadilan, di samping merakamkan latar penubuhan Pusat al-Qaraḍāwī bagi Wasatiah Islam dan Tajdid di Doha serta perjalanan intelektual pengarang dalam mendokong manhaj wasatiah sejak buku *al-Ḥalāl wa al-Ḥarām fī al-Islām* hingga Kebangkitan Islam kontemporari.",
         "highlights": [
           "Al-Quran dan al-Sunnah membina asas wasatiah melalui keseimbangan neraca (*al-mīzān*), penolakan sikap melampau (*ghuluw*/*tanattu‘*) dan sikap cuai (*tafrīṭ*/*tasayyub*), serta seruan tajdid iman dan agama.",
           "Penubuhan Pusat al-Qaraḍāwī bagi Wasatiah Islam dan Tajdid di Doha menjadi wadah institusi bagi memperjelas konsep besar wasatiah dan tajdid serta menolak syubhah penentangnya.",
@@ -314,7 +314,7 @@ window.FIQH_WASATIYYAH_DATA = {
           "blocks": [
             {
               "type": "p",
-              "text": "Kitab *Fiqh al-Wasaṭiyyah al-Islāmiyyah wa al-Tajdīd: Ma‘ālim wa Manārāt* (Fiqh Wasatiah Islam dan Tajdid: Mercu Tanda serta Menara Panduan) — Karangan: Prof. Dr. Yūsuf al-Qaraḍāwī rahimahullah — Terbitan Pusat al-Qaraḍāwī bagi Wasatiah Islam dan Tajdid, 1430 H / 2009 M."
+              "text": "Buku *Fiqh al-Wasaṭiyyah al-Islāmiyyah wa al-Tajdīd: Ma‘ālim wa Manārāt* (Fiqh Wasatiah Islam dan Tajdid: Mercu Tanda serta Menara Panduan) — Karangan: Prof. Dr. Yūsuf al-Qaraḍāwī rahimahullah — Terbitan Pusat al-Qaraḍāwī bagi Wasatiah Islam dan Tajdid, 1430 H / 2009 M."
             },
             {
               "type": "h3",
@@ -610,7 +610,7 @@ window.FIQH_WASATIYYAH_DATA = {
             1,
             2
           ],
-          "summary": "Mukadimah rasmi pengarang yang menjelaskan keserasian manhaj wasatiah dengan fitrah, akal, dan realiti zaman, sejarah cadangan projek *al-Ummah al-Wasaṭ* sehingga penubuhan Pusat al-Qaraḍāwī bagi Wasatiah Islam dan Tajdid di Doha (2008 M), serta penyusunan semula kitab ini daripada risalah awalnya.",
+          "summary": "Mukadimah rasmi pengarang yang menjelaskan keserasian manhaj wasatiah dengan fitrah, akal, dan realiti zaman, sejarah cadangan projek *al-Ummah al-Wasaṭ* sehingga penubuhan Pusat al-Qaraḍāwī bagi Wasatiah Islam dan Tajdid di Doha (2008 M), serta penyusunan semula buku ini daripada risalah awalnya.",
           "keyPoints": [
             "Manhaj wasatiah ialah jalan pertengahan yang terpelihara daripada penyelewengan pelampau (*ghuluw*) dan kecuaian golongan longgar (*tafrīṭ*).",
             "Sejarah institusi: bermula daripada gagasan *al-Ummah al-Wasaṭ*, penubuhan Fakulti Pengajian Islam di Qatar Foundation, hingga penubuhan Pusat al-Qaraḍāwī bagi Wasatiah Islam dan Tajdid.",
@@ -683,7 +683,7 @@ window.FIQH_WASATIYYAH_DATA = {
             },
             {
               "type": "p",
-              "text": "Kini aku meneliti semula karya tersebut buat kali kedua—khususnya setelah Pusat al-Qaraḍāwī membawa gelaran Wasatiah dan Tajdid—untuk aku tambahkan kepadanya mercu-mercu tanda baharu yang aku lihat amat penting sekali. Aku juga menggabungkan sebahagian mercu tanda antara satu sama lain, serta mengusahakan apa-apa yang dimudahkan oleh Allah SWT berupa penambahan, penambahbaikan, dan huraian tambahan yang bersesuaian, dengan memanfaatkan tulisan-tulisanku sejak dahulu dalam beberapa buah kitabku, sehinggalah Allah SWT menyediakan ruang untukku menghuraikannya dengan lebih panjang lebar dan terperinci. Di samping itu, aku menyusunnya semula mengikut susunan baharu yang lebih hampir kepada susunan logik berbanding susunan lamanya, agar ia tampil dalam bentuk yang paling ideal sedaya mungkin. Orang mukmin sentiasa berusaha mendaki dari suatu kebaikan menuju kebaikan yang lebih baik, dan dari yang lebih baik menuju yang paling baik, sebagaimana bimbingan al-Quran yang mengajarkan kepada kita bahawa Allah SWT menciptakan langit dan bumi, serta menciptakan mati dan hidup untuk menguji kita: siapakah antara kita yang paling baik amalannya!"
+              "text": "Kini aku meneliti semula karya tersebut buat kali kedua—khususnya setelah Pusat al-Qaraḍāwī membawa gelaran Wasatiah dan Tajdid—untuk aku tambahkan kepadanya mercu-mercu tanda baharu yang aku lihat amat penting sekali. Aku juga menggabungkan sebahagian mercu tanda antara satu sama lain, serta mengusahakan apa-apa yang dimudahkan oleh Allah SWT berupa penambahan, penambahbaikan, dan huraian tambahan yang bersesuaian, dengan memanfaatkan tulisan-tulisanku sejak dahulu dalam beberapa buah bukuku, sehinggalah Allah SWT menyediakan ruang untukku menghuraikannya dengan lebih panjang lebar dan terperinci. Di samping itu, aku menyusunnya semula mengikut susunan baharu yang lebih hampir kepada susunan logik berbanding susunan lamanya, agar ia tampil dalam bentuk yang paling ideal sedaya mungkin. Orang mukmin sentiasa berusaha mendaki dari suatu kebaikan menuju kebaikan yang lebih baik, dan dari yang lebih baik menuju yang paling baik, sebagaimana bimbingan al-Quran yang mengajarkan kepada kita bahawa Allah SWT menciptakan langit dan bumi, serta menciptakan mati dan hidup untuk menguji kita: siapakah antara kita yang paling baik amalannya!"
             },
             {
               "type": "p",
@@ -800,7 +800,7 @@ window.FIQH_WASATIYYAH_DATA = {
             7,
             8
           ],
-          "summary": "Tamhid pengarang (*Ṣilatī bi al-Wasaṭiyyah*) yang mengisahkan pegangannya terhadap manhaj wasatiah sejak lebih setengah abad lalu berteraskan *al-Islām al-Awwal*, sikap bebasnya daripada pemuja Barat dan pembeku mazhab dalam *al-Ḥalāl wa al-Ḥarām*, serta 11 neraca keseimbangan pemikiran Gerakan Islam daripada kitab *Awlawiyyāt al-Ḥarakah al-Islāmiyyah*.",
+          "summary": "Tamhid pengarang (*Ṣilatī bi al-Wasaṭiyyah*) yang mengisahkan pegangannya terhadap manhaj wasatiah sejak lebih setengah abad lalu berteraskan *al-Islām al-Awwal*, sikap bebasnya daripada pemuja Barat dan pembeku mazhab dalam *al-Ḥalāl wa al-Ḥarām*, serta 11 neraca keseimbangan pemikiran Gerakan Islam daripada buku *Awlawiyyāt al-Ḥarakah al-Islāmiyyah*.",
           "keyPoints": [
             "Wasatiah yang dimaksudkan ialah *al-Islām al-Awwal* iaitu Islam al-Quran, al-Sunnah, dan penghayatan murni generasi para sahabat sebelum dicemari bidaah dan perpecahan.",
             "Dalam *al-Ḥalāl wa al-Ḥarām* (1960 M), pengarang menolak dua kelompok ekstrem: golongan yang silau menundukkan Islam kepada tamadun Barat dan golongan yang membeku dengan hukuman serba haram tanpa neraca dalil.",
@@ -845,7 +845,7 @@ window.FIQH_WASATIYYAH_DATA = {
             },
             {
               "type": "p",
-              "text": "Kitab *al-Ḥalāl wa al-Ḥarām fī al-Islām* dan Metodologiku di Dalamnya: Aku telah mendokong manhaj wasatiah sejak lebih daripada setengah abad yang lalu. Barangkali kitab pertamaku dalam bidang ini ialah kitab *al-Ḥalāl wa al-Ḥarām fī al-Islām*, yang di dalamnya manhaj ini telah terzahir dengan jelas dalam mukadimah cetakan pertamanya yang terbit pada tahun 1960 M. Antara yang aku catatkan di dalamnya ialah: (Aku melihat kebanyakan pengkaji moden tentang Islam dan para penulis mengenainya hampir-hampir terbahagi kepada"
+              "text": "Buku *al-Ḥalāl wa al-Ḥarām fī al-Islām* dan Metodologiku di Dalamnya: Aku telah mendokong manhaj wasatiah sejak lebih daripada setengah abad yang lalu. Barangkali kitab pertamaku dalam bidang ini ialah buku *al-Ḥalāl wa al-Ḥarām fī al-Islām*, yang di dalamnya manhaj ini telah terzahir dengan jelas dalam mukadimah cetakan pertamanya yang terbit pada tahun 1960 M. Antara yang aku catatkan di dalamnya ialah: (Aku melihat kebanyakan pengkaji moden tentang Islam dan para penulis mengenainya hampir-hampir terbahagi kepada"
             },
             {
               "type": "h3",
@@ -881,7 +881,7 @@ window.FIQH_WASATIYYAH_DATA = {
             },
             {
               "type": "p",
-              "text": "Penegasanku terhadap Manhaj Wasatiah Sejak Terbit Fajar Kebangkitan Islam Kontemporari: Inilah yang telah aku nyatakan sejak dahulu dalam mukadimah cetakan pertama kitabku (*al-Ḥalāl wa al-Ḥarām*)."
+              "text": "Penegasanku terhadap Manhaj Wasatiah Sejak Terbit Fajar Kebangkitan Islam Kontemporari: Inilah yang telah aku nyatakan sejak dahulu dalam mukadimah cetakan pertama bukuku (*al-Ḥalāl wa al-Ḥarām*)."
             },
             {
               "type": "p",
@@ -889,7 +889,7 @@ window.FIQH_WASATIYYAH_DATA = {
             },
             {
               "type": "p",
-              "text": "Antara petunjuk kepada kecenderungan ini ialah apa yang diperhatikan oleh sebahagian pembaca pada tajuk-tajuk beberapa buah kitabku yang mengandungi perkataan *“baina”* (antara), seperti: *al-Fiqh al-Islāmī baina al-Aṣālah wa al-Tajdīd*, *al-Ṣaḥwah al-Islāmiyyah baina al-Juḥūd wa al-Taṭarruf*, *al-Ṣaḥwah al-Islāmiyyah baina al-Ikhtilāf al-Masyrū‘ wa al-Tafarruq al-Madzmūm*, *al-Fatwā baina al-Inḍibāṭ wa al-Tasayyub*, *al-Ijtihād baina al-Inḍibāṭ wa al-Infirāṭ*, *Thaqāfatunā baina al-Infitāḥ wa al-Inghilāq*, *Thaqāfatunā al-‘Arabiyyah al-Islāmiyyah baina al-Aṣālah wa al-Mu‘āṣarah*, dan lain-lain lagi. Kesemuanya menunjukkan bahawa wujud satu pendirian pertengahan antara dua kutub ekstrem."
+              "text": "Antara petunjuk kepada kecenderungan ini ialah apa yang diperhatikan oleh sebahagian pembaca pada tajuk-tajuk beberapa buah bukuku yang mengandungi perkataan *“baina”* (antara), seperti: *al-Fiqh al-Islāmī baina al-Aṣālah wa al-Tajdīd*, *al-Ṣaḥwah al-Islāmiyyah baina al-Juḥūd wa al-Taṭarruf*, *al-Ṣaḥwah al-Islāmiyyah baina al-Ikhtilāf al-Masyrū‘ wa al-Tafarruq al-Madzmūm*, *al-Fatwā baina al-Inḍibāṭ wa al-Tasayyub*, *al-Ijtihād baina al-Inḍibāṭ wa al-Infirāṭ*, *Thaqāfatunā baina al-Infitāḥ wa al-Inghilāq*, *Thaqāfatunā al-‘Arabiyyah al-Islāmiyyah baina al-Aṣālah wa al-Mu‘āṣarah*, dan lain-lain lagi. Kesemuanya menunjukkan bahawa wujud satu pendirian pertengahan antara dua kutub ekstrem."
             },
             {
               "type": "h3",
@@ -897,7 +897,7 @@ window.FIQH_WASATIYYAH_DATA = {
             },
             {
               "type": "p",
-              "text": "Aku telah membicarakan ciri-ciri manhaj ini, atau sebahagian daripadanya secara ringkas, dalam beberapa buah kitabku seperti *al-Ṣaḥwah al-Islāmiyyah baina al-Juḥūd wa al-Taṭarruf*, *al-Ṣaḥwah al-Islāmiyyah wa Humūm al-Waṭan al-‘Arabī wa al-Islāmī*, *Awlawiyyāt al-Ḥarakah al-Islāmiyyah fī al-Marḥalah al-Qādimah*, *al-Ṣaḥwah al-Islāmiyyah min al-Murāhaqah ilā al-Rusyd*, *Khiṭābunā al-Islāmī fī ‘Aṣr al-‘Awlamah*, dan sebagainya. Namun demikian, aku belum memperincikannya dalam sebuah kitab yang tersendiri. Cukuplah bagiku di sini untuk menyebutkan sebagai satu contoh keprihatinanku terhadap wasatiah, iaitu apa yang termuat dalam kitabku (*Awlawiyyāt al-Ḥarakah al-Islāmiyyah*) mengenai pemikiran yang kita idam-idamkan untuk Gerakan Islam di seluruh dunia—iaitu pemikiran ilmiah, salafiah, pembaharuan (tajdid), dan wasatiah. Antara yang aku ucapkan ketika itu bagi menyingkap makna-makna wasatiah ini ialah"
+              "text": "Aku telah membicarakan ciri-ciri manhaj ini, atau sebahagian daripadanya secara ringkas, dalam beberapa buah bukuku seperti *al-Ṣaḥwah al-Islāmiyyah baina al-Juḥūd wa al-Taṭarruf*, *al-Ṣaḥwah al-Islāmiyyah wa Humūm al-Waṭan al-‘Arabī wa al-Islāmī*, *Awlawiyyāt al-Ḥarakah al-Islāmiyyah fī al-Marḥalah al-Qādimah*, *al-Ṣaḥwah al-Islāmiyyah min al-Murāhaqah ilā al-Rusyd*, *Khiṭābunā al-Islāmī fī ‘Aṣr al-‘Awlamah*, dan sebagainya. Namun demikian, aku belum memperincikannya dalam sebuah kitab yang tersendiri. Cukuplah bagiku di sini untuk menyebutkan sebagai satu contoh keprihatinanku terhadap wasatiah, iaitu apa yang termuat dalam bukuku (*Awlawiyyāt al-Ḥarakah al-Islāmiyyah*) mengenai pemikiran yang kita idam-idamkan untuk Gerakan Islam di seluruh dunia—iaitu pemikiran ilmiah, salafiah, pembaharuan (tajdid), dan wasatiah. Antara yang aku ucapkan ketika itu bagi menyingkap makna-makna wasatiah ini ialah"
             },
             {
               "type": "h3",
@@ -4250,7 +4250,7 @@ window.FIQH_WASATIYYAH_DATA = {
             },
             {
               "type": "h3",
-              "text": "dunia serta syahwatnya, beliau berkata pada penghujung bab atau kitab ini:"
+              "text": "dunia serta syahwatnya, beliau berkata pada penghujung bab atau buku ini:"
             },
             {
               "type": "p",
@@ -5135,7 +5135,7 @@ window.FIQH_WASATIYYAH_DATA = {
             },
             {
               "type": "p",
-              "text": "Demikian juga sebelumnya, beliau telah memberi perhatian menerbitkan kitab-kitab guru dan pensyarah kami, tokoh ilmuwan agung al-Azhar, Syeikh Dr. Muhammad Abdullah Draz rahimahullah, yang mewakili *(wasatiah)* dengan sebaik-baik perwakilan menerusi keilmuannya yang luas yang menggabungkan antara Timur dan Barat, antara al-Azhar dengan Sorbonne, antara bahasa Arab dengan bahasa Perancis, serta antara ilmu naqli dengan ilmu akli. Keseluruhan kitab beliau daripada *(al-Naba’ al-‘Aẓīm)*, *(al-Dīn)*, *(Dustūr al-Akhlāq fī al-Qur’ān)*, *(al-Mīzān bayna al-Sunnah wa al-Bid‘ah)*, *(al-Ribā)*, dan selainnya menempuh pendekatan wasatiah ini."
+              "text": "Demikian juga sebelumnya, beliau telah memberi perhatian menerbitkan kitab-kitab guru dan pensyarah kami, tokoh ilmuwan agung al-Azhar, Syeikh Dr. Muhammad Abdullah Draz rahimahullah, yang mewakili *(wasatiah)* dengan sebaik-baik perwakilan menerusi keilmuannya yang luas yang menggabungkan antara Timur dan Barat, antara al-Azhar dengan Sorbonne, antara bahasa Arab dengan bahasa Perancis, serta antara ilmu naqli dengan ilmu akli. Keseluruhan buku beliau daripada *(al-Naba’ al-‘Aẓīm)*, *(al-Dīn)*, *(Dustūr al-Akhlāq fī al-Qur’ān)*, *(al-Mīzān bayna al-Sunnah wa al-Bid‘ah)*, *(al-Ribā)*, dan selainnya menempuh pendekatan wasatiah ini."
             },
             {
               "type": "p",
@@ -8760,7 +8760,7 @@ window.FIQH_WASATIYYAH_DATA = {
             },
             {
               "type": "p",
-              "text": "Di atas manhaj wasatiah inilah aku menulis kitab *al-Ḥalāl wa al-Ḥarām* sejak setengah abad yang lalu, dan di atasnya juga aku meneruskan penulisan kitab-kitab fiqh bersaiz besar, kecil, dan sederhana, serta siri *Taysīr al-Fiqh li al-Muslim al-Mu‘āṣir* seperti *Fiqh al-Ṭahārah*, *Fiqh al-Ṣiyām*, *Fiqh al-Tarwīḥ*, dan *Fiqh al-Ghinā’ wa al-Mūsīqā*; demikian juga dalam program-programku di saluran media khususnya di Qatar—bermula daripada rancanganku *Nūr wa Hidāyah* di Radio Qatar, melalui rancangan *Hady al-Islām* di Televisyen Qatar, rancangan *al-Minbar* dan *al-Muntadā* di Televisyen Abu Dhabi, sehinggalah rancangan terkenal saluran *al-Jazeera* iaitu *al-Syarī‘ah wa al-Ḥayāh*."
+              "text": "Di atas manhaj wasatiah inilah aku menulis buku *al-Ḥalāl wa al-Ḥarām* sejak setengah abad yang lalu, dan di atasnya juga aku meneruskan penulisan kitab-kitab fiqh bersaiz besar, kecil, dan sederhana, serta siri *Taysīr al-Fiqh li al-Muslim al-Mu‘āṣir* seperti *Fiqh al-Ṭahārah*, *Fiqh al-Ṣiyām*, *Fiqh al-Tarwīḥ*, dan *Fiqh al-Ghinā’ wa al-Mūsīqā*; demikian juga dalam program-programku di saluran media khususnya di Qatar—bermula daripada rancanganku *Nūr wa Hidāyah* di Radio Qatar, melalui rancangan *Hady al-Islām* di Televisyen Qatar, rancangan *al-Minbar* dan *al-Muntadā* di Televisyen Abu Dhabi, sehinggalah rancangan terkenal saluran *al-Jazeera* iaitu *al-Syarī‘ah wa al-Ḥayāh*."
             },
             {
               "type": "p",
@@ -8969,7 +8969,7 @@ window.FIQH_WASATIYYAH_DATA = {
         {
           "num": 168,
           "ar": "انْظُرْ فِي ذٰلِكَ كِتَابَنَا: (مَلَامِحُ الْمُجْتَمَعِ الَّذِي نَنْشُدُهُ)، نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالْقَاهِرَةِ، وَمُؤَسَّسَةِ الرِّسَالَةِ فِي بَيْرُوتَ.",
-          "bm": "Lihat mengenai perkara tersebut kitab kami: *Malāmiḥ al-Mujtama‘ alladzī Nansyuduh*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut.",
+          "bm": "Lihat mengenai perkara tersebut buku kami: *Malāmiḥ al-Mujtama‘ alladzī Nansyuduh*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut.",
           "subId": "b6-s1"
         },
         {
@@ -10893,25 +10893,25 @@ window.FIQH_WASATIYYAH_DATA = {
         {
           "num": 190,
           "ar": "انْظُرْ: كِتَابَنَا (شُمُولُ الإِسْلَامِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ وَمُؤَسَّسَةِ الرِّسَالَةِ، وَخَصِيصَةُ (الشُّمُولِ) مِنْ كِتَابِنَا (الخَصَائِصُ العَامَّةُ لِلْإِسْلَامِ).",
-          "bm": "Lihat kitab kami: *Syumūl al-Islām*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta ciri kesyumulan dalam kitab kami: *al-Khaṣā’iṣ al-‘Āmmah li al-Islām*.",
+          "bm": "Lihat buku kami: *Syumūl al-Islām*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta ciri kesyumulan dalam buku kami: *al-Khaṣā’iṣ al-‘Āmmah li al-Islām*.",
           "subId": "b8-s2"
         },
         {
           "num": 191,
           "ar": "انْظُرْ: كِتَابَنَا (المَرْجِعِيَّةُ العُلْيَا فِي الإِسْلَامِ لِلْقُرْآنِ وَالسُّنَّةِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ وَمُؤَسَّسَةِ الرِّسَالَةِ. وَانْظُرْ أَيْضًا: كِتَابَنَا (كَيْفَ نَتَعَامَلُ مَعَ القُرْآنِ العَظِيمِ؟) وَ(كَيْفَ نَتَعَامَلُ مَعَ السُّنَّةِ النَّبَوِيَّةِ؟) نَشْرُ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-          "bm": "Lihat kitab kami: *al-Marji‘iyyah al-‘Ulyā fī al-Islām li al-Qur’ān wa al-Sunnah*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah. Lihat juga kitab kami: *Kayfa Nata‘āmal ma‘a al-Qur’ān al-‘Aẓīm?* dan *Kayfa Nata‘āmal ma‘a al-Sunnah al-Nabawiyyah?*, terbitan Dār al-Syurūq di Kaherah.",
+          "bm": "Lihat buku kami: *al-Marji‘iyyah al-‘Ulyā fī al-Islām li al-Qur’ān wa al-Sunnah*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah. Lihat juga buku kami: *Kayfa Nata‘āmal ma‘a al-Qur’ān al-‘Aẓīm?* dan *Kayfa Nata‘āmal ma‘a al-Sunnah al-Nabawiyyah?*, terbitan Dār al-Syurūq di Kaherah.",
           "subId": "b8-s2"
         },
         {
           "num": 192,
           "ar": "انْظُرْ: كُتُبَنَا (الإِيمَانُ وَالحَيَاةُ) وَ(وُجُودُ اللَّهِ) وَ(حَقِيقَةُ التَّوْحِيدِ) وَ(الإِيمَانُ بِالقَدَرِ)، نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ وَمُؤَسَّسَةِ الرِّسَالَةِ فِي بَيْرُوتَ.",
-          "bm": "Lihat kitab-kitab kami: *al-Īmān wa al-Ḥayāh*, *Wujūd Allāh*, *Ḥaqīqat al-Tawḥīd*, dan *al-Īmān bi al-Qadar*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut.",
+          "bm": "Lihat buku-buku kami: *al-Īmān wa al-Ḥayāh*, *Wujūd Allāh*, *Ḥaqīqat al-Tawḥīd*, dan *al-Īmān bi al-Qadar*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut.",
           "subId": "b8-s2"
         },
         {
           "num": 193,
           "ar": "انْظُرْ: كِتَابَنَا (العِبَادَةُ فِي الإِسْلَامِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ، وَمُؤَسَّسَةِ الرِّسَالَةِ فِي بَيْرُوتَ. وَكَذٰلِكَ: سِلْسِلَةُ (فِقْهُ السُّلُوكِ) أَوْ (الطَّرِيقُ إِلَى اللَّهِ) وَقَدْ صَدَرَ مِنْهَا: الحَيَاةُ الرَّبَّانِيَّةُ وَالعِلْمُ.. النِّيَّةُ وَالإِخْلَاصُ.. التَّوَكُّلُ.. التَّوْبَةُ إِلَى اللَّهِ.. نَشْرُ مَكْتَبَةِ وَهْبَةَ وَالرِّسَالَةِ. وَسَيَصْدُرُ قَرِيبًا – بِحَوْلِ اللَّهِ –: الزُّهْدُ وَالوَرَعُ، المُرَاقَبَةُ وَالمُحَاسَبَةُ.",
-          "bm": "Lihat kitab kami: *al-‘Ibādah fī al-Islām*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut. Demikian juga siri *Fiqh al-Sulūk* atau *al-Ṭarīq ilā Allāh* yang telah diterbitkan daripadanya: *al-Ḥayāh al-Rabbāniyyah wa al-‘Ilm*, *al-Niyyah wa al-Ikhlāṣ*, *al-Tawakkul*, dan *al-Tawbah ilā Allāh*, terbitan Maktabah Wahbah dan al-Risālah; serta bakal terbit dengan izin Allah SWT: *al-Zuhd wa al-Wara‘* dan *al-Murāqabah wa al-Muḥāsabah*.",
+          "bm": "Lihat buku kami: *al-‘Ibādah fī al-Islām*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut. Demikian juga siri *Fiqh al-Sulūk* atau *al-Ṭarīq ilā Allāh* yang telah diterbitkan daripadanya: *al-Ḥayāh al-Rabbāniyyah wa al-‘Ilm*, *al-Niyyah wa al-Ikhlāṣ*, *al-Tawakkul*, dan *al-Tawbah ilā Allāh*, terbitan Maktabah Wahbah dan al-Risālah; serta bakal terbit dengan izin Allah SWT: *al-Zuhd wa al-Wara‘* dan *al-Murāqabah wa al-Muḥāsabah*.",
           "subId": "b8-s2"
         },
         {
@@ -10929,19 +10929,19 @@ window.FIQH_WASATIYYAH_DATA = {
         {
           "num": 196,
           "ar": "انْظُرْ: فَصْلَ (الأَخْلَاقُ) مِنْ كِتَابِنَا: (مَدْخَلٌ إِلَى مَعْرِفَةِ الإِسْلَامِ).",
-          "bm": "Lihat bab *al-Akhlāq* dalam kitab kami: *Madkhal ilā Ma‘rifat al-Islām*.",
+          "bm": "Lihat bab *al-Akhlāq* dalam buku kami: *Madkhal ilā Ma‘rifat al-Islām*.",
           "subId": "b8-s2"
         },
         {
           "num": 197,
           "ar": "انْظُرْ: كِتَابَنَا (خِطَابُنَا الإِسْلَامِيُّ فِي عَصْرِ العَوْلَمَةِ) نَشْرُ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-          "bm": "Lihat kitab kami: *Khiṭābunā al-Islāmī fī ‘Aṣr al-‘Awlamah*, terbitan Dār al-Syurūq di Kaherah.",
+          "bm": "Lihat buku kami: *Khiṭābunā al-Islāmī fī ‘Aṣr al-‘Awlamah*, terbitan Dār al-Syurūq di Kaherah.",
           "subId": "b8-s2"
         },
         {
           "num": 198,
           "ar": "انْظُرْ: كِتَابَنَا (العَقْلُ وَالعِلْمُ فِي القُرْآنِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ وَمُؤَسَّسَةِ الرِّسَالَةِ، وَفَصْلَ (تَقْدِيمُ العَقْلِ عَلَى الشَّرْعِ) مِنْ كِتَابِنَا (المَرْجِعِيَّةُ العُلْيَا) وَ(ثَقَافَتُنَا بَيْنَ الِانْفِتَاحِ وَالِانْغِلَاقِ) نَشْرُ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-          "bm": "Lihat kitab kami: *al-‘Aql wa al-‘Ilm fī al-Qur’ān*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta bab *Taqdīm al-‘Aql ‘alā al-Syar‘* dalam kitab kami *al-Marji‘iyyah al-‘Ulyā* dan *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, terbitan Dār al-Syurūq di Kaherah.",
+          "bm": "Lihat buku kami: *al-‘Aql wa al-‘Ilm fī al-Qur’ān*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta bab *Taqdīm al-‘Aql ‘alā al-Syar‘* dalam buku kami *al-Marji‘iyyah al-‘Ulyā* dan *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, terbitan Dār al-Syurūq di Kaherah.",
           "subId": "b8-s2"
         },
         {
@@ -10953,7 +10953,7 @@ window.FIQH_WASATIYYAH_DATA = {
         {
           "num": 200,
           "ar": "انْظُرْ فَصْلَ: التَّجْدِيدُ فِي ضَوْءِ السُّنَّةِ مِنْ كِتَابِنَا (مِنْ أَجْلِ صَحْوَةٍ رَاشِدَةٍ تُجَدِّدُ الدِّينَ وَتَنْهَضُ بِالدُّنْيَا) نَشْرُ مَكْتَبَةِ وَهْبَةَ وَمُؤَسَّسَةِ الرِّسَالَةِ، وَكِتَابَ (الِاجْتِهَادُ بَيْنَ الِانْضِبَاطِ وَالِانْفِرَاطِ) وَ(ثَقَافَتُنَا بَيْنَ الِانْفِتَاحِ وَالِانْغِلَاقِ) نَشْرُ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-          "bm": "Lihat bab *al-Tajdīd fī Ḍaw’ al-Sunnah* dalam kitab kami: *Min Ajli Ṣaḥwah Rāsyidah Tujaddid al-Dīn wa Tanhaḍ bi al-Dunyā*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta kitab *al-Ijtihād bayna al-Inḍibāṭ wa al-Infirāṭ* dan *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, terbitan Dār al-Syurūq di Kaherah.",
+          "bm": "Lihat bab *al-Tajdīd fī Ḍaw’ al-Sunnah* dalam buku kami: *Min Ajli Ṣaḥwah Rāsyidah Tujaddid al-Dīn wa Tanhaḍ bi al-Dunyā*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta buku *al-Ijtihād bayna al-Inḍibāṭ wa al-Infirāṭ* dan *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, terbitan Dār al-Syurūq di Kaherah.",
           "subId": "b8-s2"
         },
         {
@@ -10965,7 +10965,7 @@ window.FIQH_WASATIYYAH_DATA = {
         {
           "num": 202,
           "ar": "انْظُرْ: كِتَابَنَا (أَوْلَوِيَّاتُ الحَرَكَةِ الإِسْلَامِيَّةِ) وَ(الصَّحْوَةُ بَيْنَ الِاخْتِلَافِ المَشْرُوعِ وَالتَّفَرُّقِ المَذْمُومِ) وَ(الصَّحْوَةُ مِنَ المُرَاهَقَةِ إِلَى الرُّشْدِ) وَ(دِرَاسَاتٌ فِي فِقْهِ مَقَاصِدِ الشَّرِيعَةِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ وَمُؤَسَّسَةِ الرِّسَالَةِ.",
-          "bm": "Lihat kitab kami: *Awlawiyyāt al-Ḥarakah al-Islāmiyyah*, *al-Ṣaḥwah bayna al-Ikhtilāf al-Masyrū‘ wa al-Tafarruq al-Madzmūm*, *al-Ṣaḥwah min al-Murāhaqah ilā al-Rusyd*, dan *Dirāsāt fī Fiqh Maqāṣid al-Syarī‘ah*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah.",
+          "bm": "Lihat buku kami: *Awlawiyyāt al-Ḥarakah al-Islāmiyyah*, *al-Ṣaḥwah bayna al-Ikhtilāf al-Masyrū‘ wa al-Tafarruq al-Madzmūm*, *al-Ṣaḥwah min al-Murāhaqah ilā al-Rusyd*, dan *Dirāsāt fī Fiqh Maqāṣid al-Syarī‘ah*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah.",
           "subId": "b8-s2"
         },
         {
@@ -10983,13 +10983,13 @@ window.FIQH_WASATIYYAH_DATA = {
         {
           "num": 205,
           "ar": "انْظُرْ: فَتَاوَانَا حَوْلَ المَرْأَةِ وَالأُسْرَةِ مِنْ كِتَابِنَا (فَتَاوَى مُعَاصِرَةٌ) فِي أَجْزَائِهِ الأَرْبَعَةِ، وَكِتَابَنَا (مَرْكَزُ المَرْأَةِ) مِنْ سِلْسِلَةِ تَرْشِيدِ الصَّحْوَةِ.",
-          "bm": "Lihat fatwa-fatwa kami mengenai wanita dan keluarga dalam kitab kami: *Fatāwā Mu‘āṣirah* (dalam empat jilidnya), serta kitab kami: *Markaz al-Mar’ah* daripada siri *Tarsyīd al-Ṣaḥwah*.",
+          "bm": "Lihat fatwa-fatwa kami mengenai wanita dan keluarga dalam buku kami: *Fatāwā Mu‘āṣirah* (dalam empat jilidnya), serta buku kami: *Markaz al-Mar’ah* daripada siri *Tarsyīd al-Ṣaḥwah*.",
           "subId": "b8-s3"
         },
         {
           "num": 206,
           "ar": "انْظُرْ: فَصْلَ (تَكْوِينُ المُجْتَمَعِ الصَّالِحِ) مِنْ كِتَابِنَا (مَدْخَلٌ لِمَعْرِفَةِ الإِسْلَامِ)، وَانْظُرْ أَيْضًا: كِتَابَنَا (مَلَامِحُ المُجْتَمَعِ المُسْلِمِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ.",
-          "bm": "Lihat bab *Takwīn al-Mujtama‘ al-Ṣāliḥ* dalam kitab kami: *Madkhal li Ma‘rifat al-Islām*. Lihat juga kitab kami: *Malāmiḥ al-Mujtama‘ al-Muslim*, terbitan Maktabah Wahbah di Kaherah.",
+          "bm": "Lihat bab *Takwīn al-Mujtama‘ al-Ṣāliḥ* dalam buku kami: *Madkhal li Ma‘rifat al-Islām*. Lihat juga buku kami: *Malāmiḥ al-Mujtama‘ al-Muslim*, terbitan Maktabah Wahbah di Kaherah.",
           "subId": "b8-s3"
         },
         {
@@ -11001,13 +11001,13 @@ window.FIQH_WASATIYYAH_DATA = {
         {
           "num": 208,
           "ar": "انْظُرْ: كِتَابَنَا (الأُمَّةُ الإِسْلَامِيَّةُ حَقِيقَةٌ لَا وَهْمٌ) نَشْرُ مَكْتَبَةِ وَهْبَةَ. وَفَصْلَ (تَكْوِينُ المُجْتَمَعِ الصَّالِحِ) مِنْ كِتَابِنَا (مَدْخَلٌ لِمَعْرِفَةِ الإِسْلَامِ).",
-          "bm": "Lihat kitab kami: *al-Ummah al-Islāmiyyah Ḥaqīqah lā Wahm*, terbitan Maktabah Wahbah; dan bab *Takwīn al-Mujtama‘ al-Ṣāliḥ* dalam kitab kami: *Madkhal li Ma‘rifat al-Islām*.",
+          "bm": "Lihat buku kami: *al-Ummah al-Islāmiyyah Ḥaqīqah lā Wahm*, terbitan Maktabah Wahbah; dan bab *Takwīn al-Mujtama‘ al-Ṣāliḥ* dalam buku kami: *Madkhal li Ma‘rifat al-Islām*.",
           "subId": "b8-s3"
         },
         {
           "num": 209,
           "ar": "انْظُرْ: كِتَابَنَا (الدِّينُ وَالسِّيَاسَةُ)، وَكِتَابَنَا (مِنْ فِقْهِ الدَّوْلَةِ فِي الإِسْلَامِ) وَكِلَاهُمَا مِنْ نَشْرِ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-          "bm": "Lihat kitab kami: *al-Dīn wa al-Siyāsah* dan *Min Fiqh al-Dawlah fī al-Islām*, kedua-duanya terbitan Dār al-Syurūq di Kaherah.",
+          "bm": "Lihat buku kami: *al-Dīn wa al-Siyāsah* dan *Min Fiqh al-Dawlah fī al-Islām*, kedua-duanya terbitan Dār al-Syurūq di Kaherah.",
           "subId": "b8-s3"
         },
         {
@@ -11019,31 +11019,31 @@ window.FIQH_WASATIYYAH_DATA = {
         {
           "num": 211,
           "ar": "انْظُرْ: رِسَالَتَنَا (ظَاهِرَةُ الغُلُوِّ فِي التَّكْفِيرِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ. وَكِتَابَنَا (الصَّحْوَةُ الإِسْلَامِيَّةُ بَيْنَ الجُحُودِ وَالتَّطَرُّفِ) نَشْرُ (كِتَابِ الأُمَّةِ) فِي قَطَرَ، وَدَارِ الشُّرُوقِ وَغَيْرِهِمَا. وَكِتَابَنَا تَحْتَ الطَّبْعِ عَنِ (التَّكْفِيرِ).",
-          "bm": "Lihat risalah kami: *Ẓāhirat al-Ghuluw fī al-Takfīr*, terbitan Maktabah Wahbah; kitab kami *al-Ṣaḥwah al-Islāmiyyah bayna al-Juḥūd wa al-Taṭarruf*, terbitan *Kitāb al-Ummah* di Qatar, Dār al-Syurūq, dan selainnya; serta kitab kami yang sedang dalam cetakan mengenai *al-Takfīr*.",
+          "bm": "Lihat risalah kami: *Ẓāhirat al-Ghuluw fī al-Takfīr*, terbitan Maktabah Wahbah; buku kami *al-Ṣaḥwah al-Islāmiyyah bayna al-Juḥūd wa al-Taṭarruf*, terbitan *Kitāb al-Ummah* di Qatar, Dār al-Syurūq, dan selainnya; serta buku kami yang sedang dalam cetakan mengenai *al-Takfīr*.",
           "subId": "b8-s3"
         },
         {
           "num": 212,
           "ar": "انْظُرْ: كِتَابَنَا (دَوْرُ القِيَمِ وَالأَخْلَاقِ فِي الِاقْتِصَادِ الإِسْلَامِيِّ)، نَشْرُ مَكْتَبَةِ وَهْبَةَ. وَكِتَابَنَا (الزَّكَاةُ وَأَثَرُهَا فِي حَلِّ المُشْكِلَاتِ الِاقْتِصَادِيَّةِ)، وَكِتَابَنَا (فَوَائِدُ البُنُوكِ هِيَ الرِّبَا الحَرَامُ)، وَكِتَابَنَا (مُشْكِلَةُ الفَقْرِ وَكَيْفَ عَالَجَهَا الإِسْلَامُ)، وَكِتَابَنَا (مَقَاصِدُ الشَّرِيعَةِ)، وَكِتَابَنَا تَحْتَ الطَّبْعِ: (القَوَاعِدُ الحَاكِمَةُ لِفِقْهِ المُعَامَلَاتِ).",
-          "bm": "Lihat kitab kami: *Dawr al-Qiyam wa al-Akhlāq fī al-Iqtiṣād al-Islāmī*, terbitan Maktabah Wahbah; serta kitab-kitab kami: *al-Zakāh wa Atharuhā fī Ḥall al-Musykilāt al-Iqtiṣādiyyah*, *Fawā’id al-Bunūk hiya al-Ribā al-Ḥarām*, *Musykilat al-Faqr wa Kayfa ‘Ālajahā al-Islām*, *Maqāṣid al-Syarī‘ah*, dan kitab kami yang sedang dalam cetakan: *al-Qawā‘id al-Ḥākimah li Fiqh al-Mu‘āmalāt*.",
+          "bm": "Lihat buku kami: *Dawr al-Qiyam wa al-Akhlāq fī al-Iqtiṣād al-Islāmī*, terbitan Maktabah Wahbah; serta buku-buku kami: *al-Zakāh wa Atharuhā fī Ḥall al-Musykilāt al-Iqtiṣādiyyah*, *Fawā’id al-Bunūk hiya al-Ribā al-Ḥarām*, *Musykilat al-Faqr wa Kayfa ‘Ālajahā al-Islām*, *Maqāṣid al-Syarī‘ah*, dan buku kami yang sedang dalam cetakan: *al-Qawā‘id al-Ḥākimah li Fiqh al-Mu‘āmalāt*.",
           "subId": "b8-s3"
         },
         {
           "num": 213,
           "ar": "انْظُرْ: رِسَالَتَنَا (التَّعَدُّدِيَّةُ الدِّينِيَّةُ وَاللُّغَوِيَّةُ)، وَكِتَابَنَا (ثَقَافَتُنَا بَيْنَ الِانْفِتَاحِ وَالِانْغِلَاقِ)، وَمَقَالَةَ: (ثَقَافَةُ التَّسَامُحِ).",
-          "bm": "Lihat risalah kami: *al-Ta‘addudiyyah al-Dīniyyah wa al-Lughawiyyah*, kitab kami *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, dan makalah *Thaqāfat al-Tasāmuḥ*.",
+          "bm": "Lihat risalah kami: *al-Ta‘addudiyyah al-Dīniyyah wa al-Lughawiyyah*, buku kami *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, dan makalah *Thaqāfat al-Tasāmuḥ*.",
           "subId": "b8-s3"
         },
         {
           "num": 214,
           "ar": "انْظُرْ: كِتَابَنَا (الإِسْلَامُ حَضَارَةُ الغَدِ)، وَرِسَالَتَنَا: (مِنْ مَعَالِمِ الرِّسَالَةِ الحَضَارِيَّةِ لِأُمَّتِنَا) مِنْ رَسَائِلِ تَرْشِيدِ الصَّحْوَةِ، كِلَاهُمَا نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ.",
-          "bm": "Lihat kitab kami: *al-Islām Ḥaḍārat al-Ghad* dan risalah kami: *Min Ma‘ālim al-Risālah al-Ḥaḍāriyyah li Ummatinā* daripada siri *Rasā’il Tarsyīd al-Ṣaḥwah*, kedua-duanya terbitan Maktabah Wahbah di Kaherah.",
+          "bm": "Lihat buku kami: *al-Islām Ḥaḍārat al-Ghad* dan risalah kami: *Min Ma‘ālim al-Risālah al-Ḥaḍāriyyah li Ummatinā* daripada siri *Rasā’il Tarsyīd al-Ṣaḥwah*, kedua-duanya terbitan Maktabah Wahbah di Kaherah.",
           "subId": "b8-s3"
         },
         {
           "num": 215,
           "ar": "انْظُرْ: كِتَابَنَا (تَارِيخُنَا المُفْتَرَى عَلَيْهِ) نَشْرُ دَارِ الشُّرُوقِ.",
-          "bm": "Lihat kitab kami: *Tārīkhunā al-Muftarā ‘alayh*, terbitan Dār al-Syurūq.",
+          "bm": "Lihat buku kami: *Tārīkhunā al-Muftarā ‘alayh*, terbitan Dār al-Syurūq.",
           "subId": "b8-s3"
         },
         {
@@ -11061,7 +11061,7 @@ window.FIQH_WASATIYYAH_DATA = {
         {
           "num": 218,
           "ar": "انْظُرْ: كِتَابَنَا (رِعَايَةُ البِيئَةِ فِي شَرِيعَةِ الإِسْلَامِ) وَ(السُّنَّةُ مَصْدَرًا لِلْمَعْرِفَةِ وَالحَضَارَةِ) نَشْرُ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-          "bm": "Lihat kitab kami: *Ri‘āyat al-Bī’ah fī Syarī‘at al-Islām* dan *al-Sunnah Maṣdaran li al-Ma‘rifah wa al-Ḥaḍārah*, terbitan Dār al-Syurūq di Kaherah.",
+          "bm": "Lihat buku kami: *Ri‘āyat al-Bī’ah fī Syarī‘at al-Islām* dan *al-Sunnah Maṣdaran li al-Ma‘rifah wa al-Ḥaḍārah*, terbitan Dār al-Syurūq di Kaherah.",
           "subId": "b8-s4"
         },
         {
@@ -11073,19 +11073,19 @@ window.FIQH_WASATIYYAH_DATA = {
         {
           "num": 220,
           "ar": "انْظُرْ: كِتَابَنَا الكَبِيرَ (فِقْهُ الجِهَادِ) وَرِسَالَةَ (القُدْسُ قِصَّةُ كُلِّ مُسْلِمٍ) نَشْرُ مَكْتَبَةِ وَهْبَةَ، وَكِتَابَنَا (الإِسْلَامُ وَالعُنْفُ) نَشْرُ دَارِ الشُّرُوقِ.",
-          "bm": "Lihat karya besar kami: *Fiqh al-Jihād* dan risalah *al-Quds Qiṣṣat Kull Muslim*, terbitan Maktabah Wahbah; serta kitab kami *al-Islām wa al-‘Unf*, terbitan Dār al-Syurūq.",
+          "bm": "Lihat karya besar kami: *Fiqh al-Jihād* dan risalah *al-Quds Qiṣṣat Kull Muslim*, terbitan Maktabah Wahbah; serta buku kami *al-Islām wa al-‘Unf*, terbitan Dār al-Syurūq.",
           "subId": "b8-s4"
         },
         {
           "num": 221,
           "ar": "انْظُرْ: كِتَابَنَا (فِي فِقْهِ الأَقَلِّيَّاتِ) نَشْرُ دَارِ الشُّرُوقِ.",
-          "bm": "Lihat kitab kami: *Fī Fiqh al-Aqalliyyāt*, terbitan Dār al-Syurūq.",
+          "bm": "Lihat buku kami: *Fī Fiqh al-Aqalliyyāt*, terbitan Dār al-Syurūq.",
           "subId": "b8-s4"
         },
         {
           "num": 222,
           "ar": "رَاجِعْ فِي هٰذَا: كِتَابَنَا (غَيْرُ المُسْلِمِينَ فِي المُجْتَمَعِ الإِسْلَامِيِّ) وَرِسَالَتَنَا (الأَقَلِّيَّاتُ الدِّينِيَّةُ وَالحَلُّ الإِسْلَامِيُّ).",
-          "bm": "Rujuk mengenai hal ini kitab kami: *Ghayr al-Muslimīn fī al-Mujtama‘ al-Islāmī* dan risalah kami: *al-Aqalliyyāt al-Dīniyyah wa al-Ḥall al-Islāmī*.",
+          "bm": "Rujuk mengenai hal ini buku kami: *Ghayr al-Muslimīn fī al-Mujtama‘ al-Islāmī* dan risalah kami: *al-Aqalliyyāt al-Dīniyyah wa al-Ḥall al-Islāmī*.",
           "subId": "b8-s4"
         },
         {
@@ -11103,7 +11103,7 @@ window.FIQH_WASATIYYAH_DATA = {
         {
           "num": 225,
           "ar": "رَاجِعْ: كِتَابَنَا (الصَّحْوَةُ الإِسْلَامِيَّةُ مِنَ المُرَاهَقَةِ إِلَى الرُّشْدِ) فَصْلَ: مِنَ التَّعْسِيرِ وَالتَّنْفِيرِ إِلَى التَّيْسِيرِ وَالتَّبْشِيرِ.",
-          "bm": "Rujuk kitab kami: *al-Ṣaḥwah al-Islāmiyyah min al-Murāhaqah ilā al-Rusyd*, bab *Min al-Ta‘sīr wa al-Tanfīr ilā al-Taysīr wa al-Tabsyīr*.",
+          "bm": "Rujuk buku kami: *al-Ṣaḥwah al-Islāmiyyah min al-Murāhaqah ilā al-Rusyd*, bab *Min al-Ta‘sīr wa al-Tanfīr ilā al-Taysīr wa al-Tabsyīr*.",
           "subId": "b8-s4"
         },
         {
@@ -11127,19 +11127,19 @@ window.FIQH_WASATIYYAH_DATA = {
         {
           "num": 229,
           "ar": "انْظُرْ: كِتَابَنَا (مُوجِبَاتُ تَغَيُّرِ الفَتْوَى)، نَشْرُ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-          "bm": "Lihat kitab kami: *Mūjibāt Taghayyur al-Fatwā*, terbitan Dār al-Syurūq di Kaherah.",
+          "bm": "Lihat buku kami: *Mūjibāt Taghayyur al-Fatwā*, terbitan Dār al-Syurūq di Kaherah.",
           "subId": "b8-s4"
         },
         {
           "num": 230,
           "ar": "انْظُرْ: فَصْلَ الجَمْعِ بَيْنَ الثَّبَاتِ وَالمُرُونَةِ فِي كِتَابِنَا (الخَصَائِصُ العَامَّةُ لِلْإِسْلَامِ).",
-          "bm": "Lihat bab *al-Jam‘ bayna al-Tsabāt wa al-Murūnah* dalam kitab kami: *al-Khaṣā’iṣ al-‘Āmmah li al-Islām*.",
+          "bm": "Lihat bab *al-Jam‘ bayna al-Tsabāt wa al-Murūnah* dalam buku kami: *al-Khaṣā’iṣ al-‘Āmmah li al-Islām*.",
           "subId": "b8-s4"
         },
         {
           "num": 231,
           "ar": "انْظُرْ: كِتَابَنَا (بَيِّنَاتُ الحَلِّ الإِسْلَامِيِّ) فَصْلَ: نَعَمْ لِلتَّحْدِيثِ، لَا لِلتَّغْرِيبِ. نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ.",
-          "bm": "Lihat kitab kami: *Bayyināt al-Ḥall al-Islāmī*, bab *Na‘am li al-Taḥdīts, Lā li al-Taghrīb*, terbitan Maktabah Wahbah di Kaherah.",
+          "bm": "Lihat buku kami: *Bayyināt al-Ḥall al-Islāmī*, bab *Na‘am li al-Taḥdīts, Lā li al-Taghrīb*, terbitan Maktabah Wahbah di Kaherah.",
           "subId": "b8-s4"
         },
         {
@@ -11151,19 +11151,19 @@ window.FIQH_WASATIYYAH_DATA = {
         {
           "num": 233,
           "ar": "رَاجِعْ: كِتَابَنَا (فِي فِقْهِ الأَوْلَوِيَّاتِ) وَكِتَابَنَا (الصَّحْوَةُ الإِسْلَامِيَّةُ بَيْنَ الجُحُودِ وَالتَّطَرُّفِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ.",
-          "bm": "Rujuk kitab kami: *Fī Fiqh al-Awlawiyyāt* dan kitab kami *al-Ṣaḥwah al-Islāmiyyah bayna al-Juḥūd wa al-Taṭarruf*, terbitan Maktabah Wahbah di Kaherah.",
+          "bm": "Rujuk buku kami: *Fī Fiqh al-Awlawiyyāt* dan buku kami *al-Ṣaḥwah al-Islāmiyyah bayna al-Juḥūd wa al-Taṭarruf*, terbitan Maktabah Wahbah di Kaherah.",
           "subId": "b8-s4"
         },
         {
           "num": 234,
           "ar": "انْظُرْ فِي فِقْهِ التَّغْيِيرِ كِتَابَنَا: (الحَلُّ الإِسْلَامِيُّ فَرِيضَةٌ وَضَرُورَةٌ) نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ، وَمُؤَسَّسَةِ الرِّسَالَةِ فِي بَيْرُوتَ.",
-          "bm": "Lihat mengenai fiqh perubahan dalam kitab kami: *al-Ḥall al-Islāmī Farīḍah wa Ḍarūrah*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut.",
+          "bm": "Lihat mengenai fiqh perubahan dalam buku kami: *al-Ḥall al-Islāmī Farīḍah wa Ḍarūrah*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut.",
           "subId": "b8-s4"
         },
         {
           "num": 235,
           "ar": "انْظُرْ: كِتَابَنَا (ثَقَافَتُنَا العَرَبِيَّةُ الإِسْلَامِيَّةُ بَيْنَ الأَصَالَةِ وَالمُعَاصَرَةِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ، وَفَصْلَ (أَصَالَةٌ لَا رَجْعِيَّةٌ وَتَحْدِيثٌ لَا تَغْرِيبٌ) مِنْ كِتَابِنَا (بَيِّنَاتُ الحَلِّ الإِسْلَامِيِّ) طَبْعَةُ مُؤَسَّسَةِ الرِّسَالَةِ وَمَكْتَبَةِ وَهْبَةَ.",
-          "bm": "Lihat kitab kami: *Thaqāfatunā al-‘Arabiyyah al-Islāmiyyah bayna al-Aṣālah wa al-Mu‘āṣarah*, terbitan Maktabah Wahbah; serta bab *Aṣālah lā Raj‘iyyah wa Taḥdīts lā Taghrīb* dalam kitab kami *Bayyināt al-Ḥall al-Islāmī*, cetakan Mu’assasah al-Risālah dan Maktabah Wahbah.",
+          "bm": "Lihat buku kami: *Thaqāfatunā al-‘Arabiyyah al-Islāmiyyah bayna al-Aṣālah wa al-Mu‘āṣarah*, terbitan Maktabah Wahbah; serta bab *Aṣālah lā Raj‘iyyah wa Taḥdīts lā Taghrīb* dalam buku kami *Bayyināt al-Ḥall al-Islāmī*, cetakan Mu’assasah al-Risālah dan Maktabah Wahbah.",
           "subId": "b8-s4"
         }
       ],
@@ -11585,7 +11585,7 @@ window.FIQH_WASATIYYAH_DATA = {
             },
             {
               "type": "p",
-              "text": "*(Catatan Pengarang):* Lihat kitab-kitab kami: *al-Īmān wa al-Ḥayāh*, *Wujūd Allāh*, *Ḥaqīqat al-Tawḥīd*, dan *al-Īmān bi al-Qadar*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut."
+              "text": "*(Catatan Pengarang):* Lihat buku-buku kami: *al-Īmān wa al-Ḥayāh*, *Wujūd Allāh*, *Ḥaqīqat al-Tawḥīd*, dan *al-Īmān bi al-Qadar*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut."
             },
             {
               "type": "p",
@@ -12398,7 +12398,7 @@ window.FIQH_WASATIYYAH_DATA = {
             },
             {
               "type": "p",
-              "text": "*(Catatan Pengarang):* Lihat kitab kami: *Ri‘āyat al-Bī’ah fī Syarī‘at al-Islām* dan *al-Sunnah Maṣdaran li al-Ma‘rifah wa al-Ḥaḍārah*, terbitan Dār al-Syurūq di Kaherah. *(Sambungan perenggan):* ...Allah SWT dan apa yang ditundukkan-Nya untuknya di alam semesta, serta keberkatan langit dan bumi yang diturunkan-Nya—yang mana manusia terhalang daripadanya akibat kefasikan, pencerobohan, dan jauhnya mereka daripada takwa kepada Allah SWT."
+              "text": "*(Catatan Pengarang):* Lihat buku kami: *Ri‘āyat al-Bī’ah fī Syarī‘at al-Islām* dan *al-Sunnah Maṣdaran li al-Ma‘rifah wa al-Ḥaḍārah*, terbitan Dār al-Syurūq di Kaherah. *(Sambungan perenggan):* ...Allah SWT dan apa yang ditundukkan-Nya untuknya di alam semesta, serta keberkatan langit dan bumi yang diturunkan-Nya—yang mana manusia terhalang daripadanya akibat kefasikan, pencerobohan, dan jauhnya mereka daripada takwa kepada Allah SWT."
             },
             {
               "type": "h3",
@@ -12622,7 +12622,7 @@ window.FIQH_WASATIYYAH_DATA = {
             },
             {
               "type": "p",
-              "text": "*(Catatan Pengarang):* Lihat mengenai fiqh perubahan dalam kitab kami: *al-Ḥall al-Islāmī Farīḍah wa Ḍarūrah*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut. *(Sambungan perenggan):* Wajib dibezakan dengan jelas antara tahap Ilahi (yang maksum) daripada warisan tersebut—seperti al-Quran al-Karim dan al-Sunnah al-Nabawiah yang sahih—dengan tahap kemanusiaan daripadanya, yang merangkumi huraian akal Islam terhadap tahap yang maksum itu termasuk fiqh Islam dan usul fiqhnya. Namun tidak harus menolak keseluruhan warisan ini termasuk huraian terhadap sisi yang maksum itu, kerana hal tersebut bererti menolak sisi yang maksum itu juga."
+              "text": "*(Catatan Pengarang):* Lihat mengenai fiqh perubahan dalam buku kami: *al-Ḥall al-Islāmī Farīḍah wa Ḍarūrah*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut. *(Sambungan perenggan):* Wajib dibezakan dengan jelas antara tahap Ilahi (yang maksum) daripada warisan tersebut—seperti al-Quran al-Karim dan al-Sunnah al-Nabawiah yang sahih—dengan tahap kemanusiaan daripadanya, yang merangkumi huraian akal Islam terhadap tahap yang maksum itu termasuk fiqh Islam dan usul fiqhnya. Namun tidak harus menolak keseluruhan warisan ini termasuk huraian terhadap sisi yang maksum itu, kerana hal tersebut bererti menolak sisi yang maksum itu juga."
             },
             {
               "type": "p",
@@ -12920,7 +12920,7 @@ window.FIQH_WASATIYYAH_DATA = {
           "titleAr": "خَاتِمَةٌ: مُخْتَصَرُ مَعَالِمِ وَمَنَارَاتِ الْوَسَطِيَّةِ وَالتَّجْدِيدِ",
           "status": "complete",
           "footnoteNums": [],
-          "summary": "Penutup kitab yang menghimpunkan ikhtisar padat kesemua 30 mercu tanda dan menara panduan wasatiah serta tajdid dalam rumusan yang mudah diingati, dirujuk, dan dijadikan pegangan bersama oleh para ulama, pendakwah, serta penggerak kebangkitan umat.",
+          "summary": "Penutup buku yang menghimpunkan ikhtisar padat kesemua 30 mercu tanda dan menara panduan wasatiah serta tajdid dalam rumusan yang mudah diingati, dirujuk, dan dijadikan pegangan bersama oleh para ulama, pendakwah, serta penggerak kebangkitan umat.",
           "keyPoints": [
             "Khatimah menyarikan kesemua 30 mercu tanda daripada asas ilmu, wahyu, akidah tauhid, ibadah, akhlak, dakwah, nilai kemanusiaan, akal, ijtihad, hingga fiqh baharu.",
             "Rumusan ini merangkumi dimensi sosial dan kenegaraan: pembelaan wanita, keluarga, masyarakat saling menanggung, kesatuan umat, negara adil, larangan takfir, ekonomi Islam, kepelbagaian, tamadun, seni, alam sekitar, perdamaian serta jihad, dan hak minoriti.",
@@ -13219,8 +13219,8 @@ window.FIQH_WASATIYYAH_DATA = {
     {
       "id": "inf-01",
       "src": "./images/infografik-01.svg",
-      "title": "Peta Induk Kitab Fiqh al-Wasaṭiyyah wa al-Tajdīd (9 Bahagian)",
-      "caption": "Struktur keseluruhan kitab *Fiqh al-Wasaṭiyyah al-Islāmiyyah wa al-Tajdīd* karya Prof. Dr. Yūsuf al-Qaraḍāwī rahimahullah (211 halaman, 36 subtopik).",
+      "title": "Peta Induk Buku Fiqh al-Wasaṭiyyah wa al-Tajdīd (9 Bahagian)",
+      "caption": "Struktur keseluruhan buku *Fiqh al-Wasaṭiyyah al-Islāmiyyah wa al-Tajdīd* karya Prof. Dr. Yūsuf al-Qaraḍāwī rahimahullah (211 halaman, 36 subtopik).",
       "targetCh": 0,
       "targetSt": 0
     },
@@ -13701,10 +13701,10 @@ window.FIQH_WASATIYYAH_DATA = {
       "chapterGroup": "m",
       "subRef": "0.2",
       "type": "roman",
-      "q": "Antara kenyataan berikut, yang manakah tepat menggambarkan latar penubuhan Pusat al-Qaraḍāwī bagi Wasatiah Islam dan Tajdid serta tujuan penyusunan semula kitab ini?",
+      "q": "Antara kenyataan berikut, yang manakah tepat menggambarkan latar penubuhan Pusat al-Qaraḍāwī bagi Wasatiah Islam dan Tajdid serta tujuan penyusunan semula buku ini?",
       "statements": [
         "i. Pengisytiharan penubuhannya diumumkan pada tahun 2008 M bersempena majlis konvokesyen sulung Fakulti Pengajian Islam di bawah Qatar Foundation.",
-        "ii. Kitab ini merupakan terbitan kedua pusat tersebut selepas penerbitan kitab besar pengarang berjudul *Fiqh al-Jihād*.",
+        "ii. Buku ini merupakan terbitan kedua pusat tersebut selepas penerbitan kitab besar pengarang berjudul *Fiqh al-Jihād*.",
         "iii. Edisi baharu ini hanya mencetak semula risalah terbitan Kuwait tanpa sebarang penambahan atau penyusunan semula.",
         "iv. Pengarang menegaskan bahawa istilah besar seperti wasatiah dan tajdid mesti dijelaskan makna, rukun, dan hujahnya agar tidak disalahfahami."
       ],
@@ -13742,7 +13742,7 @@ window.FIQH_WASATIYYAH_DATA = {
       "chapterGroup": "m",
       "subRef": "0.3",
       "type": "multi",
-      "q": "Pilih SEMUA neraca keseimbangan pemikiran wasatiah yang digariskan oleh Prof. Dr. Yūsuf al-Qaraḍāwī dalam nukilan daripada kitab *Awlawiyyāt al-Ḥarakah al-Islāmiyyah*:",
+      "q": "Pilih SEMUA neraca keseimbangan pemikiran wasatiah yang digariskan oleh Prof. Dr. Yūsuf al-Qaraḍāwī dalam nukilan daripada buku *Awlawiyyāt al-Ḥarakah al-Islāmiyyah*:",
       "options": [
         "Pertengahan antara golongan yang mengkuduskan khazanah warisan silam (*turāth*) dengan golongan yang membuangnya sama sekali",
         "Pertengahan antara golongan yang tenggelam dalam politik sehingga mengorbankan tarbiah dengan golongan yang mengabaikan politik sama sekali",
@@ -13754,7 +13754,7 @@ window.FIQH_WASATIYYAH_DATA = {
         1,
         3
       ],
-      "explain": "Ketiga-tiga pilihan (A, B dan D) dinyatakan secara langsung dalam senarai ciri pemikiran wasatiah yang dinukilkan daripada kitab *Awlawiyyāt al-Ḥarakah al-Islāmiyyah* pada akhir Tamhid."
+      "explain": "Ketiga-tiga pilihan (A, B dan D) dinyatakan secara langsung dalam senarai ciri pemikiran wasatiah yang dinukilkan daripada buku *Awlawiyyāt al-Ḥarakah al-Islāmiyyah* pada akhir Tamhid."
     },
     {
       "chapterGroup": "m",
@@ -16188,9 +16188,9 @@ window.FIQH_WASATIYYAH_DATA = {
       "origNum": 1,
       "section": "Bab 6 · الْفَصْلُ السَّادِسُ",
       "subId": "b6-s1",
-      "text": "Lihat mengenai perkara tersebut kitab kami: *Malāmiḥ al-Mujtama‘ alladzī Nansyuduh*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut.",
+      "text": "Lihat mengenai perkara tersebut buku kami: *Malāmiḥ al-Mujtama‘ alladzī Nansyuduh*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut.",
       "ar": "انْظُرْ فِي ذٰلِكَ كِتَابَنَا: (مَلَامِحُ الْمُجْتَمَعِ الَّذِي نَنْشُدُهُ)، نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالْقَاهِرَةِ، وَمُؤَسَّسَةِ الرِّسَالَةِ فِي بَيْرُوتَ.",
-      "bm": "Lihat mengenai perkara tersebut kitab kami: *Malāmiḥ al-Mujtama‘ alladzī Nansyuduh*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut."
+      "bm": "Lihat mengenai perkara tersebut buku kami: *Malāmiḥ al-Mujtama‘ alladzī Nansyuduh*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut."
     },
     {
       "num": 169,
@@ -16386,36 +16386,36 @@ window.FIQH_WASATIYYAH_DATA = {
       "origNum": 1,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s2",
-      "text": "Lihat kitab kami: *Syumūl al-Islām*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta ciri kesyumulan dalam kitab kami: *al-Khaṣā’iṣ al-‘Āmmah li al-Islām*.",
+      "text": "Lihat buku kami: *Syumūl al-Islām*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta ciri kesyumulan dalam buku kami: *al-Khaṣā’iṣ al-‘Āmmah li al-Islām*.",
       "ar": "انْظُرْ: كِتَابَنَا (شُمُولُ الإِسْلَامِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ وَمُؤَسَّسَةِ الرِّسَالَةِ، وَخَصِيصَةُ (الشُّمُولِ) مِنْ كِتَابِنَا (الخَصَائِصُ العَامَّةُ لِلْإِسْلَامِ).",
-      "bm": "Lihat kitab kami: *Syumūl al-Islām*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta ciri kesyumulan dalam kitab kami: *al-Khaṣā’iṣ al-‘Āmmah li al-Islām*."
+      "bm": "Lihat buku kami: *Syumūl al-Islām*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta ciri kesyumulan dalam buku kami: *al-Khaṣā’iṣ al-‘Āmmah li al-Islām*."
     },
     {
       "num": 191,
       "origNum": 2,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s2",
-      "text": "Lihat kitab kami: *al-Marji‘iyyah al-‘Ulyā fī al-Islām li al-Qur’ān wa al-Sunnah*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah. Lihat juga kitab kami: *Kayfa Nata‘āmal ma‘a al-Qur’ān al-‘Aẓīm?* dan *Kayfa Nata‘āmal ma‘a al-Sunnah al-Nabawiyyah?*, terbitan Dār al-Syurūq di Kaherah.",
+      "text": "Lihat buku kami: *al-Marji‘iyyah al-‘Ulyā fī al-Islām li al-Qur’ān wa al-Sunnah*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah. Lihat juga buku kami: *Kayfa Nata‘āmal ma‘a al-Qur’ān al-‘Aẓīm?* dan *Kayfa Nata‘āmal ma‘a al-Sunnah al-Nabawiyyah?*, terbitan Dār al-Syurūq di Kaherah.",
       "ar": "انْظُرْ: كِتَابَنَا (المَرْجِعِيَّةُ العُلْيَا فِي الإِسْلَامِ لِلْقُرْآنِ وَالسُّنَّةِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ وَمُؤَسَّسَةِ الرِّسَالَةِ. وَانْظُرْ أَيْضًا: كِتَابَنَا (كَيْفَ نَتَعَامَلُ مَعَ القُرْآنِ العَظِيمِ؟) وَ(كَيْفَ نَتَعَامَلُ مَعَ السُّنَّةِ النَّبَوِيَّةِ؟) نَشْرُ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-      "bm": "Lihat kitab kami: *al-Marji‘iyyah al-‘Ulyā fī al-Islām li al-Qur’ān wa al-Sunnah*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah. Lihat juga kitab kami: *Kayfa Nata‘āmal ma‘a al-Qur’ān al-‘Aẓīm?* dan *Kayfa Nata‘āmal ma‘a al-Sunnah al-Nabawiyyah?*, terbitan Dār al-Syurūq di Kaherah."
+      "bm": "Lihat buku kami: *al-Marji‘iyyah al-‘Ulyā fī al-Islām li al-Qur’ān wa al-Sunnah*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah. Lihat juga buku kami: *Kayfa Nata‘āmal ma‘a al-Qur’ān al-‘Aẓīm?* dan *Kayfa Nata‘āmal ma‘a al-Sunnah al-Nabawiyyah?*, terbitan Dār al-Syurūq di Kaherah."
     },
     {
       "num": 192,
       "origNum": 3,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s2",
-      "text": "Lihat kitab-kitab kami: *al-Īmān wa al-Ḥayāh*, *Wujūd Allāh*, *Ḥaqīqat al-Tawḥīd*, dan *al-Īmān bi al-Qadar*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut.",
+      "text": "Lihat buku-buku kami: *al-Īmān wa al-Ḥayāh*, *Wujūd Allāh*, *Ḥaqīqat al-Tawḥīd*, dan *al-Īmān bi al-Qadar*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut.",
       "ar": "انْظُرْ: كُتُبَنَا (الإِيمَانُ وَالحَيَاةُ) وَ(وُجُودُ اللَّهِ) وَ(حَقِيقَةُ التَّوْحِيدِ) وَ(الإِيمَانُ بِالقَدَرِ)، نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ وَمُؤَسَّسَةِ الرِّسَالَةِ فِي بَيْرُوتَ.",
-      "bm": "Lihat kitab-kitab kami: *al-Īmān wa al-Ḥayāh*, *Wujūd Allāh*, *Ḥaqīqat al-Tawḥīd*, dan *al-Īmān bi al-Qadar*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut."
+      "bm": "Lihat buku-buku kami: *al-Īmān wa al-Ḥayāh*, *Wujūd Allāh*, *Ḥaqīqat al-Tawḥīd*, dan *al-Īmān bi al-Qadar*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut."
     },
     {
       "num": 193,
       "origNum": 4,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s2",
-      "text": "Lihat kitab kami: *al-‘Ibādah fī al-Islām*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut. Demikian juga siri *Fiqh al-Sulūk* atau *al-Ṭarīq ilā Allāh* yang telah diterbitkan daripadanya: *al-Ḥayāh al-Rabbāniyyah wa al-‘Ilm*, *al-Niyyah wa al-Ikhlāṣ*, *al-Tawakkul*, dan *al-Tawbah ilā Allāh*, terbitan Maktabah Wahbah dan al-Risālah; serta bakal terbit dengan izin Allah SWT: *al-Zuhd wa al-Wara‘* dan *al-Murāqabah wa al-Muḥāsabah*.",
+      "text": "Lihat buku kami: *al-‘Ibādah fī al-Islām*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut. Demikian juga siri *Fiqh al-Sulūk* atau *al-Ṭarīq ilā Allāh* yang telah diterbitkan daripadanya: *al-Ḥayāh al-Rabbāniyyah wa al-‘Ilm*, *al-Niyyah wa al-Ikhlāṣ*, *al-Tawakkul*, dan *al-Tawbah ilā Allāh*, terbitan Maktabah Wahbah dan al-Risālah; serta bakal terbit dengan izin Allah SWT: *al-Zuhd wa al-Wara‘* dan *al-Murāqabah wa al-Muḥāsabah*.",
       "ar": "انْظُرْ: كِتَابَنَا (العِبَادَةُ فِي الإِسْلَامِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ، وَمُؤَسَّسَةِ الرِّسَالَةِ فِي بَيْرُوتَ. وَكَذٰلِكَ: سِلْسِلَةُ (فِقْهُ السُّلُوكِ) أَوْ (الطَّرِيقُ إِلَى اللَّهِ) وَقَدْ صَدَرَ مِنْهَا: الحَيَاةُ الرَّبَّانِيَّةُ وَالعِلْمُ.. النِّيَّةُ وَالإِخْلَاصُ.. التَّوَكُّلُ.. التَّوْبَةُ إِلَى اللَّهِ.. نَشْرُ مَكْتَبَةِ وَهْبَةَ وَالرِّسَالَةِ. وَسَيَصْدُرُ قَرِيبًا – بِحَوْلِ اللَّهِ –: الزُّهْدُ وَالوَرَعُ، المُرَاقَبَةُ وَالمُحَاسَبَةُ.",
-      "bm": "Lihat kitab kami: *al-‘Ibādah fī al-Islām*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut. Demikian juga siri *Fiqh al-Sulūk* atau *al-Ṭarīq ilā Allāh* yang telah diterbitkan daripadanya: *al-Ḥayāh al-Rabbāniyyah wa al-‘Ilm*, *al-Niyyah wa al-Ikhlāṣ*, *al-Tawakkul*, dan *al-Tawbah ilā Allāh*, terbitan Maktabah Wahbah dan al-Risālah; serta bakal terbit dengan izin Allah SWT: *al-Zuhd wa al-Wara‘* dan *al-Murāqabah wa al-Muḥāsabah*."
+      "bm": "Lihat buku kami: *al-‘Ibādah fī al-Islām*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut. Demikian juga siri *Fiqh al-Sulūk* atau *al-Ṭarīq ilā Allāh* yang telah diterbitkan daripadanya: *al-Ḥayāh al-Rabbāniyyah wa al-‘Ilm*, *al-Niyyah wa al-Ikhlāṣ*, *al-Tawakkul*, dan *al-Tawbah ilā Allāh*, terbitan Maktabah Wahbah dan al-Risālah; serta bakal terbit dengan izin Allah SWT: *al-Zuhd wa al-Wara‘* dan *al-Murāqabah wa al-Muḥāsabah*."
     },
     {
       "num": 194,
@@ -16440,27 +16440,27 @@ window.FIQH_WASATIYYAH_DATA = {
       "origNum": 7,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s2",
-      "text": "Lihat bab *al-Akhlāq* dalam kitab kami: *Madkhal ilā Ma‘rifat al-Islām*.",
+      "text": "Lihat bab *al-Akhlāq* dalam buku kami: *Madkhal ilā Ma‘rifat al-Islām*.",
       "ar": "انْظُرْ: فَصْلَ (الأَخْلَاقُ) مِنْ كِتَابِنَا: (مَدْخَلٌ إِلَى مَعْرِفَةِ الإِسْلَامِ).",
-      "bm": "Lihat bab *al-Akhlāq* dalam kitab kami: *Madkhal ilā Ma‘rifat al-Islām*."
+      "bm": "Lihat bab *al-Akhlāq* dalam buku kami: *Madkhal ilā Ma‘rifat al-Islām*."
     },
     {
       "num": 197,
       "origNum": 8,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s2",
-      "text": "Lihat kitab kami: *Khiṭābunā al-Islāmī fī ‘Aṣr al-‘Awlamah*, terbitan Dār al-Syurūq di Kaherah.",
+      "text": "Lihat buku kami: *Khiṭābunā al-Islāmī fī ‘Aṣr al-‘Awlamah*, terbitan Dār al-Syurūq di Kaherah.",
       "ar": "انْظُرْ: كِتَابَنَا (خِطَابُنَا الإِسْلَامِيُّ فِي عَصْرِ العَوْلَمَةِ) نَشْرُ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-      "bm": "Lihat kitab kami: *Khiṭābunā al-Islāmī fī ‘Aṣr al-‘Awlamah*, terbitan Dār al-Syurūq di Kaherah."
+      "bm": "Lihat buku kami: *Khiṭābunā al-Islāmī fī ‘Aṣr al-‘Awlamah*, terbitan Dār al-Syurūq di Kaherah."
     },
     {
       "num": 198,
       "origNum": 9,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s2",
-      "text": "Lihat kitab kami: *al-‘Aql wa al-‘Ilm fī al-Qur’ān*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta bab *Taqdīm al-‘Aql ‘alā al-Syar‘* dalam kitab kami *al-Marji‘iyyah al-‘Ulyā* dan *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, terbitan Dār al-Syurūq di Kaherah.",
+      "text": "Lihat buku kami: *al-‘Aql wa al-‘Ilm fī al-Qur’ān*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta bab *Taqdīm al-‘Aql ‘alā al-Syar‘* dalam buku kami *al-Marji‘iyyah al-‘Ulyā* dan *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, terbitan Dār al-Syurūq di Kaherah.",
       "ar": "انْظُرْ: كِتَابَنَا (العَقْلُ وَالعِلْمُ فِي القُرْآنِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ وَمُؤَسَّسَةِ الرِّسَالَةِ، وَفَصْلَ (تَقْدِيمُ العَقْلِ عَلَى الشَّرْعِ) مِنْ كِتَابِنَا (المَرْجِعِيَّةُ العُلْيَا) وَ(ثَقَافَتُنَا بَيْنَ الِانْفِتَاحِ وَالِانْغِلَاقِ) نَشْرُ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-      "bm": "Lihat kitab kami: *al-‘Aql wa al-‘Ilm fī al-Qur’ān*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta bab *Taqdīm al-‘Aql ‘alā al-Syar‘* dalam kitab kami *al-Marji‘iyyah al-‘Ulyā* dan *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, terbitan Dār al-Syurūq di Kaherah."
+      "bm": "Lihat buku kami: *al-‘Aql wa al-‘Ilm fī al-Qur’ān*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta bab *Taqdīm al-‘Aql ‘alā al-Syar‘* dalam buku kami *al-Marji‘iyyah al-‘Ulyā* dan *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, terbitan Dār al-Syurūq di Kaherah."
     },
     {
       "num": 199,
@@ -16476,9 +16476,9 @@ window.FIQH_WASATIYYAH_DATA = {
       "origNum": 11,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s2",
-      "text": "Lihat bab *al-Tajdīd fī Ḍaw’ al-Sunnah* dalam kitab kami: *Min Ajli Ṣaḥwah Rāsyidah Tujaddid al-Dīn wa Tanhaḍ bi al-Dunyā*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta kitab *al-Ijtihād bayna al-Inḍibāṭ wa al-Infirāṭ* dan *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, terbitan Dār al-Syurūq di Kaherah.",
+      "text": "Lihat bab *al-Tajdīd fī Ḍaw’ al-Sunnah* dalam buku kami: *Min Ajli Ṣaḥwah Rāsyidah Tujaddid al-Dīn wa Tanhaḍ bi al-Dunyā*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta buku *al-Ijtihād bayna al-Inḍibāṭ wa al-Infirāṭ* dan *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, terbitan Dār al-Syurūq di Kaherah.",
       "ar": "انْظُرْ فَصْلَ: التَّجْدِيدُ فِي ضَوْءِ السُّنَّةِ مِنْ كِتَابِنَا (مِنْ أَجْلِ صَحْوَةٍ رَاشِدَةٍ تُجَدِّدُ الدِّينَ وَتَنْهَضُ بِالدُّنْيَا) نَشْرُ مَكْتَبَةِ وَهْبَةَ وَمُؤَسَّسَةِ الرِّسَالَةِ، وَكِتَابَ (الِاجْتِهَادُ بَيْنَ الِانْضِبَاطِ وَالِانْفِرَاطِ) وَ(ثَقَافَتُنَا بَيْنَ الِانْفِتَاحِ وَالِانْغِلَاقِ) نَشْرُ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-      "bm": "Lihat bab *al-Tajdīd fī Ḍaw’ al-Sunnah* dalam kitab kami: *Min Ajli Ṣaḥwah Rāsyidah Tujaddid al-Dīn wa Tanhaḍ bi al-Dunyā*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta kitab *al-Ijtihād bayna al-Inḍibāṭ wa al-Infirāṭ* dan *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, terbitan Dār al-Syurūq di Kaherah."
+      "bm": "Lihat bab *al-Tajdīd fī Ḍaw’ al-Sunnah* dalam buku kami: *Min Ajli Ṣaḥwah Rāsyidah Tujaddid al-Dīn wa Tanhaḍ bi al-Dunyā*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah; serta buku *al-Ijtihād bayna al-Inḍibāṭ wa al-Infirāṭ* dan *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, terbitan Dār al-Syurūq di Kaherah."
     },
     {
       "num": 201,
@@ -16494,9 +16494,9 @@ window.FIQH_WASATIYYAH_DATA = {
       "origNum": 13,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s2",
-      "text": "Lihat kitab kami: *Awlawiyyāt al-Ḥarakah al-Islāmiyyah*, *al-Ṣaḥwah bayna al-Ikhtilāf al-Masyrū‘ wa al-Tafarruq al-Madzmūm*, *al-Ṣaḥwah min al-Murāhaqah ilā al-Rusyd*, dan *Dirāsāt fī Fiqh Maqāṣid al-Syarī‘ah*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah.",
+      "text": "Lihat buku kami: *Awlawiyyāt al-Ḥarakah al-Islāmiyyah*, *al-Ṣaḥwah bayna al-Ikhtilāf al-Masyrū‘ wa al-Tafarruq al-Madzmūm*, *al-Ṣaḥwah min al-Murāhaqah ilā al-Rusyd*, dan *Dirāsāt fī Fiqh Maqāṣid al-Syarī‘ah*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah.",
       "ar": "انْظُرْ: كِتَابَنَا (أَوْلَوِيَّاتُ الحَرَكَةِ الإِسْلَامِيَّةِ) وَ(الصَّحْوَةُ بَيْنَ الِاخْتِلَافِ المَشْرُوعِ وَالتَّفَرُّقِ المَذْمُومِ) وَ(الصَّحْوَةُ مِنَ المُرَاهَقَةِ إِلَى الرُّشْدِ) وَ(دِرَاسَاتٌ فِي فِقْهِ مَقَاصِدِ الشَّرِيعَةِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ وَمُؤَسَّسَةِ الرِّسَالَةِ.",
-      "bm": "Lihat kitab kami: *Awlawiyyāt al-Ḥarakah al-Islāmiyyah*, *al-Ṣaḥwah bayna al-Ikhtilāf al-Masyrū‘ wa al-Tafarruq al-Madzmūm*, *al-Ṣaḥwah min al-Murāhaqah ilā al-Rusyd*, dan *Dirāsāt fī Fiqh Maqāṣid al-Syarī‘ah*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah."
+      "bm": "Lihat buku kami: *Awlawiyyāt al-Ḥarakah al-Islāmiyyah*, *al-Ṣaḥwah bayna al-Ikhtilāf al-Masyrū‘ wa al-Tafarruq al-Madzmūm*, *al-Ṣaḥwah min al-Murāhaqah ilā al-Rusyd*, dan *Dirāsāt fī Fiqh Maqāṣid al-Syarī‘ah*, terbitan Maktabah Wahbah dan Mu’assasah al-Risālah."
     },
     {
       "num": 203,
@@ -16521,18 +16521,18 @@ window.FIQH_WASATIYYAH_DATA = {
       "origNum": 16,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s3",
-      "text": "Lihat fatwa-fatwa kami mengenai wanita dan keluarga dalam kitab kami: *Fatāwā Mu‘āṣirah* (dalam empat jilidnya), serta kitab kami: *Markaz al-Mar’ah* daripada siri *Tarsyīd al-Ṣaḥwah*.",
+      "text": "Lihat fatwa-fatwa kami mengenai wanita dan keluarga dalam buku kami: *Fatāwā Mu‘āṣirah* (dalam empat jilidnya), serta buku kami: *Markaz al-Mar’ah* daripada siri *Tarsyīd al-Ṣaḥwah*.",
       "ar": "انْظُرْ: فَتَاوَانَا حَوْلَ المَرْأَةِ وَالأُسْرَةِ مِنْ كِتَابِنَا (فَتَاوَى مُعَاصِرَةٌ) فِي أَجْزَائِهِ الأَرْبَعَةِ، وَكِتَابَنَا (مَرْكَزُ المَرْأَةِ) مِنْ سِلْسِلَةِ تَرْشِيدِ الصَّحْوَةِ.",
-      "bm": "Lihat fatwa-fatwa kami mengenai wanita dan keluarga dalam kitab kami: *Fatāwā Mu‘āṣirah* (dalam empat jilidnya), serta kitab kami: *Markaz al-Mar’ah* daripada siri *Tarsyīd al-Ṣaḥwah*."
+      "bm": "Lihat fatwa-fatwa kami mengenai wanita dan keluarga dalam buku kami: *Fatāwā Mu‘āṣirah* (dalam empat jilidnya), serta buku kami: *Markaz al-Mar’ah* daripada siri *Tarsyīd al-Ṣaḥwah*."
     },
     {
       "num": 206,
       "origNum": 17,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s3",
-      "text": "Lihat bab *Takwīn al-Mujtama‘ al-Ṣāliḥ* dalam kitab kami: *Madkhal li Ma‘rifat al-Islām*. Lihat juga kitab kami: *Malāmiḥ al-Mujtama‘ al-Muslim*, terbitan Maktabah Wahbah di Kaherah.",
+      "text": "Lihat bab *Takwīn al-Mujtama‘ al-Ṣāliḥ* dalam buku kami: *Madkhal li Ma‘rifat al-Islām*. Lihat juga buku kami: *Malāmiḥ al-Mujtama‘ al-Muslim*, terbitan Maktabah Wahbah di Kaherah.",
       "ar": "انْظُرْ: فَصْلَ (تَكْوِينُ المُجْتَمَعِ الصَّالِحِ) مِنْ كِتَابِنَا (مَدْخَلٌ لِمَعْرِفَةِ الإِسْلَامِ)، وَانْظُرْ أَيْضًا: كِتَابَنَا (مَلَامِحُ المُجْتَمَعِ المُسْلِمِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ.",
-      "bm": "Lihat bab *Takwīn al-Mujtama‘ al-Ṣāliḥ* dalam kitab kami: *Madkhal li Ma‘rifat al-Islām*. Lihat juga kitab kami: *Malāmiḥ al-Mujtama‘ al-Muslim*, terbitan Maktabah Wahbah di Kaherah."
+      "bm": "Lihat bab *Takwīn al-Mujtama‘ al-Ṣāliḥ* dalam buku kami: *Madkhal li Ma‘rifat al-Islām*. Lihat juga buku kami: *Malāmiḥ al-Mujtama‘ al-Muslim*, terbitan Maktabah Wahbah di Kaherah."
     },
     {
       "num": 207,
@@ -16548,18 +16548,18 @@ window.FIQH_WASATIYYAH_DATA = {
       "origNum": 19,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s3",
-      "text": "Lihat kitab kami: *al-Ummah al-Islāmiyyah Ḥaqīqah lā Wahm*, terbitan Maktabah Wahbah; dan bab *Takwīn al-Mujtama‘ al-Ṣāliḥ* dalam kitab kami: *Madkhal li Ma‘rifat al-Islām*.",
+      "text": "Lihat buku kami: *al-Ummah al-Islāmiyyah Ḥaqīqah lā Wahm*, terbitan Maktabah Wahbah; dan bab *Takwīn al-Mujtama‘ al-Ṣāliḥ* dalam buku kami: *Madkhal li Ma‘rifat al-Islām*.",
       "ar": "انْظُرْ: كِتَابَنَا (الأُمَّةُ الإِسْلَامِيَّةُ حَقِيقَةٌ لَا وَهْمٌ) نَشْرُ مَكْتَبَةِ وَهْبَةَ. وَفَصْلَ (تَكْوِينُ المُجْتَمَعِ الصَّالِحِ) مِنْ كِتَابِنَا (مَدْخَلٌ لِمَعْرِفَةِ الإِسْلَامِ).",
-      "bm": "Lihat kitab kami: *al-Ummah al-Islāmiyyah Ḥaqīqah lā Wahm*, terbitan Maktabah Wahbah; dan bab *Takwīn al-Mujtama‘ al-Ṣāliḥ* dalam kitab kami: *Madkhal li Ma‘rifat al-Islām*."
+      "bm": "Lihat buku kami: *al-Ummah al-Islāmiyyah Ḥaqīqah lā Wahm*, terbitan Maktabah Wahbah; dan bab *Takwīn al-Mujtama‘ al-Ṣāliḥ* dalam buku kami: *Madkhal li Ma‘rifat al-Islām*."
     },
     {
       "num": 209,
       "origNum": 20,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s3",
-      "text": "Lihat kitab kami: *al-Dīn wa al-Siyāsah* dan *Min Fiqh al-Dawlah fī al-Islām*, kedua-duanya terbitan Dār al-Syurūq di Kaherah.",
+      "text": "Lihat buku kami: *al-Dīn wa al-Siyāsah* dan *Min Fiqh al-Dawlah fī al-Islām*, kedua-duanya terbitan Dār al-Syurūq di Kaherah.",
       "ar": "انْظُرْ: كِتَابَنَا (الدِّينُ وَالسِّيَاسَةُ)، وَكِتَابَنَا (مِنْ فِقْهِ الدَّوْلَةِ فِي الإِسْلَامِ) وَكِلَاهُمَا مِنْ نَشْرِ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-      "bm": "Lihat kitab kami: *al-Dīn wa al-Siyāsah* dan *Min Fiqh al-Dawlah fī al-Islām*, kedua-duanya terbitan Dār al-Syurūq di Kaherah."
+      "bm": "Lihat buku kami: *al-Dīn wa al-Siyāsah* dan *Min Fiqh al-Dawlah fī al-Islām*, kedua-duanya terbitan Dār al-Syurūq di Kaherah."
     },
     {
       "num": 210,
@@ -16575,45 +16575,45 @@ window.FIQH_WASATIYYAH_DATA = {
       "origNum": 22,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s3",
-      "text": "Lihat risalah kami: *Ẓāhirat al-Ghuluw fī al-Takfīr*, terbitan Maktabah Wahbah; kitab kami *al-Ṣaḥwah al-Islāmiyyah bayna al-Juḥūd wa al-Taṭarruf*, terbitan *Kitāb al-Ummah* di Qatar, Dār al-Syurūq, dan selainnya; serta kitab kami yang sedang dalam cetakan mengenai *al-Takfīr*.",
+      "text": "Lihat risalah kami: *Ẓāhirat al-Ghuluw fī al-Takfīr*, terbitan Maktabah Wahbah; buku kami *al-Ṣaḥwah al-Islāmiyyah bayna al-Juḥūd wa al-Taṭarruf*, terbitan *Kitāb al-Ummah* di Qatar, Dār al-Syurūq, dan selainnya; serta buku kami yang sedang dalam cetakan mengenai *al-Takfīr*.",
       "ar": "انْظُرْ: رِسَالَتَنَا (ظَاهِرَةُ الغُلُوِّ فِي التَّكْفِيرِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ. وَكِتَابَنَا (الصَّحْوَةُ الإِسْلَامِيَّةُ بَيْنَ الجُحُودِ وَالتَّطَرُّفِ) نَشْرُ (كِتَابِ الأُمَّةِ) فِي قَطَرَ، وَدَارِ الشُّرُوقِ وَغَيْرِهِمَا. وَكِتَابَنَا تَحْتَ الطَّبْعِ عَنِ (التَّكْفِيرِ).",
-      "bm": "Lihat risalah kami: *Ẓāhirat al-Ghuluw fī al-Takfīr*, terbitan Maktabah Wahbah; kitab kami *al-Ṣaḥwah al-Islāmiyyah bayna al-Juḥūd wa al-Taṭarruf*, terbitan *Kitāb al-Ummah* di Qatar, Dār al-Syurūq, dan selainnya; serta kitab kami yang sedang dalam cetakan mengenai *al-Takfīr*."
+      "bm": "Lihat risalah kami: *Ẓāhirat al-Ghuluw fī al-Takfīr*, terbitan Maktabah Wahbah; buku kami *al-Ṣaḥwah al-Islāmiyyah bayna al-Juḥūd wa al-Taṭarruf*, terbitan *Kitāb al-Ummah* di Qatar, Dār al-Syurūq, dan selainnya; serta buku kami yang sedang dalam cetakan mengenai *al-Takfīr*."
     },
     {
       "num": 212,
       "origNum": 23,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s3",
-      "text": "Lihat kitab kami: *Dawr al-Qiyam wa al-Akhlāq fī al-Iqtiṣād al-Islāmī*, terbitan Maktabah Wahbah; serta kitab-kitab kami: *al-Zakāh wa Atharuhā fī Ḥall al-Musykilāt al-Iqtiṣādiyyah*, *Fawā’id al-Bunūk hiya al-Ribā al-Ḥarām*, *Musykilat al-Faqr wa Kayfa ‘Ālajahā al-Islām*, *Maqāṣid al-Syarī‘ah*, dan kitab kami yang sedang dalam cetakan: *al-Qawā‘id al-Ḥākimah li Fiqh al-Mu‘āmalāt*.",
+      "text": "Lihat buku kami: *Dawr al-Qiyam wa al-Akhlāq fī al-Iqtiṣād al-Islāmī*, terbitan Maktabah Wahbah; serta buku-buku kami: *al-Zakāh wa Atharuhā fī Ḥall al-Musykilāt al-Iqtiṣādiyyah*, *Fawā’id al-Bunūk hiya al-Ribā al-Ḥarām*, *Musykilat al-Faqr wa Kayfa ‘Ālajahā al-Islām*, *Maqāṣid al-Syarī‘ah*, dan buku kami yang sedang dalam cetakan: *al-Qawā‘id al-Ḥākimah li Fiqh al-Mu‘āmalāt*.",
       "ar": "انْظُرْ: كِتَابَنَا (دَوْرُ القِيَمِ وَالأَخْلَاقِ فِي الِاقْتِصَادِ الإِسْلَامِيِّ)، نَشْرُ مَكْتَبَةِ وَهْبَةَ. وَكِتَابَنَا (الزَّكَاةُ وَأَثَرُهَا فِي حَلِّ المُشْكِلَاتِ الِاقْتِصَادِيَّةِ)، وَكِتَابَنَا (فَوَائِدُ البُنُوكِ هِيَ الرِّبَا الحَرَامُ)، وَكِتَابَنَا (مُشْكِلَةُ الفَقْرِ وَكَيْفَ عَالَجَهَا الإِسْلَامُ)، وَكِتَابَنَا (مَقَاصِدُ الشَّرِيعَةِ)، وَكِتَابَنَا تَحْتَ الطَّبْعِ: (القَوَاعِدُ الحَاكِمَةُ لِفِقْهِ المُعَامَلَاتِ).",
-      "bm": "Lihat kitab kami: *Dawr al-Qiyam wa al-Akhlāq fī al-Iqtiṣād al-Islāmī*, terbitan Maktabah Wahbah; serta kitab-kitab kami: *al-Zakāh wa Atharuhā fī Ḥall al-Musykilāt al-Iqtiṣādiyyah*, *Fawā’id al-Bunūk hiya al-Ribā al-Ḥarām*, *Musykilat al-Faqr wa Kayfa ‘Ālajahā al-Islām*, *Maqāṣid al-Syarī‘ah*, dan kitab kami yang sedang dalam cetakan: *al-Qawā‘id al-Ḥākimah li Fiqh al-Mu‘āmalāt*."
+      "bm": "Lihat buku kami: *Dawr al-Qiyam wa al-Akhlāq fī al-Iqtiṣād al-Islāmī*, terbitan Maktabah Wahbah; serta buku-buku kami: *al-Zakāh wa Atharuhā fī Ḥall al-Musykilāt al-Iqtiṣādiyyah*, *Fawā’id al-Bunūk hiya al-Ribā al-Ḥarām*, *Musykilat al-Faqr wa Kayfa ‘Ālajahā al-Islām*, *Maqāṣid al-Syarī‘ah*, dan buku kami yang sedang dalam cetakan: *al-Qawā‘id al-Ḥākimah li Fiqh al-Mu‘āmalāt*."
     },
     {
       "num": 213,
       "origNum": 24,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s3",
-      "text": "Lihat risalah kami: *al-Ta‘addudiyyah al-Dīniyyah wa al-Lughawiyyah*, kitab kami *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, dan makalah *Thaqāfat al-Tasāmuḥ*.",
+      "text": "Lihat risalah kami: *al-Ta‘addudiyyah al-Dīniyyah wa al-Lughawiyyah*, buku kami *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, dan makalah *Thaqāfat al-Tasāmuḥ*.",
       "ar": "انْظُرْ: رِسَالَتَنَا (التَّعَدُّدِيَّةُ الدِّينِيَّةُ وَاللُّغَوِيَّةُ)، وَكِتَابَنَا (ثَقَافَتُنَا بَيْنَ الِانْفِتَاحِ وَالِانْغِلَاقِ)، وَمَقَالَةَ: (ثَقَافَةُ التَّسَامُحِ).",
-      "bm": "Lihat risalah kami: *al-Ta‘addudiyyah al-Dīniyyah wa al-Lughawiyyah*, kitab kami *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, dan makalah *Thaqāfat al-Tasāmuḥ*."
+      "bm": "Lihat risalah kami: *al-Ta‘addudiyyah al-Dīniyyah wa al-Lughawiyyah*, buku kami *Thaqāfatunā bayna al-Infitāḥ wa al-Inghilāq*, dan makalah *Thaqāfat al-Tasāmuḥ*."
     },
     {
       "num": 214,
       "origNum": 25,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s3",
-      "text": "Lihat kitab kami: *al-Islām Ḥaḍārat al-Ghad* dan risalah kami: *Min Ma‘ālim al-Risālah al-Ḥaḍāriyyah li Ummatinā* daripada siri *Rasā’il Tarsyīd al-Ṣaḥwah*, kedua-duanya terbitan Maktabah Wahbah di Kaherah.",
+      "text": "Lihat buku kami: *al-Islām Ḥaḍārat al-Ghad* dan risalah kami: *Min Ma‘ālim al-Risālah al-Ḥaḍāriyyah li Ummatinā* daripada siri *Rasā’il Tarsyīd al-Ṣaḥwah*, kedua-duanya terbitan Maktabah Wahbah di Kaherah.",
       "ar": "انْظُرْ: كِتَابَنَا (الإِسْلَامُ حَضَارَةُ الغَدِ)، وَرِسَالَتَنَا: (مِنْ مَعَالِمِ الرِّسَالَةِ الحَضَارِيَّةِ لِأُمَّتِنَا) مِنْ رَسَائِلِ تَرْشِيدِ الصَّحْوَةِ، كِلَاهُمَا نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ.",
-      "bm": "Lihat kitab kami: *al-Islām Ḥaḍārat al-Ghad* dan risalah kami: *Min Ma‘ālim al-Risālah al-Ḥaḍāriyyah li Ummatinā* daripada siri *Rasā’il Tarsyīd al-Ṣaḥwah*, kedua-duanya terbitan Maktabah Wahbah di Kaherah."
+      "bm": "Lihat buku kami: *al-Islām Ḥaḍārat al-Ghad* dan risalah kami: *Min Ma‘ālim al-Risālah al-Ḥaḍāriyyah li Ummatinā* daripada siri *Rasā’il Tarsyīd al-Ṣaḥwah*, kedua-duanya terbitan Maktabah Wahbah di Kaherah."
     },
     {
       "num": 215,
       "origNum": 26,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s3",
-      "text": "Lihat kitab kami: *Tārīkhunā al-Muftarā ‘alayh*, terbitan Dār al-Syurūq.",
+      "text": "Lihat buku kami: *Tārīkhunā al-Muftarā ‘alayh*, terbitan Dār al-Syurūq.",
       "ar": "انْظُرْ: كِتَابَنَا (تَارِيخُنَا المُفْتَرَى عَلَيْهِ) نَشْرُ دَارِ الشُّرُوقِ.",
-      "bm": "Lihat kitab kami: *Tārīkhunā al-Muftarā ‘alayh*, terbitan Dār al-Syurūq."
+      "bm": "Lihat buku kami: *Tārīkhunā al-Muftarā ‘alayh*, terbitan Dār al-Syurūq."
     },
     {
       "num": 216,
@@ -16638,9 +16638,9 @@ window.FIQH_WASATIYYAH_DATA = {
       "origNum": 29,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s4",
-      "text": "Lihat kitab kami: *Ri‘āyat al-Bī’ah fī Syarī‘at al-Islām* dan *al-Sunnah Maṣdaran li al-Ma‘rifah wa al-Ḥaḍārah*, terbitan Dār al-Syurūq di Kaherah.",
+      "text": "Lihat buku kami: *Ri‘āyat al-Bī’ah fī Syarī‘at al-Islām* dan *al-Sunnah Maṣdaran li al-Ma‘rifah wa al-Ḥaḍārah*, terbitan Dār al-Syurūq di Kaherah.",
       "ar": "انْظُرْ: كِتَابَنَا (رِعَايَةُ البِيئَةِ فِي شَرِيعَةِ الإِسْلَامِ) وَ(السُّنَّةُ مَصْدَرًا لِلْمَعْرِفَةِ وَالحَضَارَةِ) نَشْرُ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-      "bm": "Lihat kitab kami: *Ri‘āyat al-Bī’ah fī Syarī‘at al-Islām* dan *al-Sunnah Maṣdaran li al-Ma‘rifah wa al-Ḥaḍārah*, terbitan Dār al-Syurūq di Kaherah."
+      "bm": "Lihat buku kami: *Ri‘āyat al-Bī’ah fī Syarī‘at al-Islām* dan *al-Sunnah Maṣdaran li al-Ma‘rifah wa al-Ḥaḍārah*, terbitan Dār al-Syurūq di Kaherah."
     },
     {
       "num": 219,
@@ -16656,27 +16656,27 @@ window.FIQH_WASATIYYAH_DATA = {
       "origNum": 31,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s4",
-      "text": "Lihat karya besar kami: *Fiqh al-Jihād* dan risalah *al-Quds Qiṣṣat Kull Muslim*, terbitan Maktabah Wahbah; serta kitab kami *al-Islām wa al-‘Unf*, terbitan Dār al-Syurūq.",
+      "text": "Lihat karya besar kami: *Fiqh al-Jihād* dan risalah *al-Quds Qiṣṣat Kull Muslim*, terbitan Maktabah Wahbah; serta buku kami *al-Islām wa al-‘Unf*, terbitan Dār al-Syurūq.",
       "ar": "انْظُرْ: كِتَابَنَا الكَبِيرَ (فِقْهُ الجِهَادِ) وَرِسَالَةَ (القُدْسُ قِصَّةُ كُلِّ مُسْلِمٍ) نَشْرُ مَكْتَبَةِ وَهْبَةَ، وَكِتَابَنَا (الإِسْلَامُ وَالعُنْفُ) نَشْرُ دَارِ الشُّرُوقِ.",
-      "bm": "Lihat karya besar kami: *Fiqh al-Jihād* dan risalah *al-Quds Qiṣṣat Kull Muslim*, terbitan Maktabah Wahbah; serta kitab kami *al-Islām wa al-‘Unf*, terbitan Dār al-Syurūq."
+      "bm": "Lihat karya besar kami: *Fiqh al-Jihād* dan risalah *al-Quds Qiṣṣat Kull Muslim*, terbitan Maktabah Wahbah; serta buku kami *al-Islām wa al-‘Unf*, terbitan Dār al-Syurūq."
     },
     {
       "num": 221,
       "origNum": 32,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s4",
-      "text": "Lihat kitab kami: *Fī Fiqh al-Aqalliyyāt*, terbitan Dār al-Syurūq.",
+      "text": "Lihat buku kami: *Fī Fiqh al-Aqalliyyāt*, terbitan Dār al-Syurūq.",
       "ar": "انْظُرْ: كِتَابَنَا (فِي فِقْهِ الأَقَلِّيَّاتِ) نَشْرُ دَارِ الشُّرُوقِ.",
-      "bm": "Lihat kitab kami: *Fī Fiqh al-Aqalliyyāt*, terbitan Dār al-Syurūq."
+      "bm": "Lihat buku kami: *Fī Fiqh al-Aqalliyyāt*, terbitan Dār al-Syurūq."
     },
     {
       "num": 222,
       "origNum": 33,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s4",
-      "text": "Rujuk mengenai hal ini kitab kami: *Ghayr al-Muslimīn fī al-Mujtama‘ al-Islāmī* dan risalah kami: *al-Aqalliyyāt al-Dīniyyah wa al-Ḥall al-Islāmī*.",
+      "text": "Rujuk mengenai hal ini buku kami: *Ghayr al-Muslimīn fī al-Mujtama‘ al-Islāmī* dan risalah kami: *al-Aqalliyyāt al-Dīniyyah wa al-Ḥall al-Islāmī*.",
       "ar": "رَاجِعْ فِي هٰذَا: كِتَابَنَا (غَيْرُ المُسْلِمِينَ فِي المُجْتَمَعِ الإِسْلَامِيِّ) وَرِسَالَتَنَا (الأَقَلِّيَّاتُ الدِّينِيَّةُ وَالحَلُّ الإِسْلَامِيُّ).",
-      "bm": "Rujuk mengenai hal ini kitab kami: *Ghayr al-Muslimīn fī al-Mujtama‘ al-Islāmī* dan risalah kami: *al-Aqalliyyāt al-Dīniyyah wa al-Ḥall al-Islāmī*."
+      "bm": "Rujuk mengenai hal ini buku kami: *Ghayr al-Muslimīn fī al-Mujtama‘ al-Islāmī* dan risalah kami: *al-Aqalliyyāt al-Dīniyyah wa al-Ḥall al-Islāmī*."
     },
     {
       "num": 223,
@@ -16701,9 +16701,9 @@ window.FIQH_WASATIYYAH_DATA = {
       "origNum": 36,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s4",
-      "text": "Rujuk kitab kami: *al-Ṣaḥwah al-Islāmiyyah min al-Murāhaqah ilā al-Rusyd*, bab *Min al-Ta‘sīr wa al-Tanfīr ilā al-Taysīr wa al-Tabsyīr*.",
+      "text": "Rujuk buku kami: *al-Ṣaḥwah al-Islāmiyyah min al-Murāhaqah ilā al-Rusyd*, bab *Min al-Ta‘sīr wa al-Tanfīr ilā al-Taysīr wa al-Tabsyīr*.",
       "ar": "رَاجِعْ: كِتَابَنَا (الصَّحْوَةُ الإِسْلَامِيَّةُ مِنَ المُرَاهَقَةِ إِلَى الرُّشْدِ) فَصْلَ: مِنَ التَّعْسِيرِ وَالتَّنْفِيرِ إِلَى التَّيْسِيرِ وَالتَّبْشِيرِ.",
-      "bm": "Rujuk kitab kami: *al-Ṣaḥwah al-Islāmiyyah min al-Murāhaqah ilā al-Rusyd*, bab *Min al-Ta‘sīr wa al-Tanfīr ilā al-Taysīr wa al-Tabsyīr*."
+      "bm": "Rujuk buku kami: *al-Ṣaḥwah al-Islāmiyyah min al-Murāhaqah ilā al-Rusyd*, bab *Min al-Ta‘sīr wa al-Tanfīr ilā al-Taysīr wa al-Tabsyīr*."
     },
     {
       "num": 226,
@@ -16737,27 +16737,27 @@ window.FIQH_WASATIYYAH_DATA = {
       "origNum": 40,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s4",
-      "text": "Lihat kitab kami: *Mūjibāt Taghayyur al-Fatwā*, terbitan Dār al-Syurūq di Kaherah.",
+      "text": "Lihat buku kami: *Mūjibāt Taghayyur al-Fatwā*, terbitan Dār al-Syurūq di Kaherah.",
       "ar": "انْظُرْ: كِتَابَنَا (مُوجِبَاتُ تَغَيُّرِ الفَتْوَى)، نَشْرُ دَارِ الشُّرُوقِ بِالقَاهِرَةِ.",
-      "bm": "Lihat kitab kami: *Mūjibāt Taghayyur al-Fatwā*, terbitan Dār al-Syurūq di Kaherah."
+      "bm": "Lihat buku kami: *Mūjibāt Taghayyur al-Fatwā*, terbitan Dār al-Syurūq di Kaherah."
     },
     {
       "num": 230,
       "origNum": 41,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s4",
-      "text": "Lihat bab *al-Jam‘ bayna al-Tsabāt wa al-Murūnah* dalam kitab kami: *al-Khaṣā’iṣ al-‘Āmmah li al-Islām*.",
+      "text": "Lihat bab *al-Jam‘ bayna al-Tsabāt wa al-Murūnah* dalam buku kami: *al-Khaṣā’iṣ al-‘Āmmah li al-Islām*.",
       "ar": "انْظُرْ: فَصْلَ الجَمْعِ بَيْنَ الثَّبَاتِ وَالمُرُونَةِ فِي كِتَابِنَا (الخَصَائِصُ العَامَّةُ لِلْإِسْلَامِ).",
-      "bm": "Lihat bab *al-Jam‘ bayna al-Tsabāt wa al-Murūnah* dalam kitab kami: *al-Khaṣā’iṣ al-‘Āmmah li al-Islām*."
+      "bm": "Lihat bab *al-Jam‘ bayna al-Tsabāt wa al-Murūnah* dalam buku kami: *al-Khaṣā’iṣ al-‘Āmmah li al-Islām*."
     },
     {
       "num": 231,
       "origNum": 42,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s4",
-      "text": "Lihat kitab kami: *Bayyināt al-Ḥall al-Islāmī*, bab *Na‘am li al-Taḥdīts, Lā li al-Taghrīb*, terbitan Maktabah Wahbah di Kaherah.",
+      "text": "Lihat buku kami: *Bayyināt al-Ḥall al-Islāmī*, bab *Na‘am li al-Taḥdīts, Lā li al-Taghrīb*, terbitan Maktabah Wahbah di Kaherah.",
       "ar": "انْظُرْ: كِتَابَنَا (بَيِّنَاتُ الحَلِّ الإِسْلَامِيِّ) فَصْلَ: نَعَمْ لِلتَّحْدِيثِ، لَا لِلتَّغْرِيبِ. نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ.",
-      "bm": "Lihat kitab kami: *Bayyināt al-Ḥall al-Islāmī*, bab *Na‘am li al-Taḥdīts, Lā li al-Taghrīb*, terbitan Maktabah Wahbah di Kaherah."
+      "bm": "Lihat buku kami: *Bayyināt al-Ḥall al-Islāmī*, bab *Na‘am li al-Taḥdīts, Lā li al-Taghrīb*, terbitan Maktabah Wahbah di Kaherah."
     },
     {
       "num": 232,
@@ -16773,34 +16773,34 @@ window.FIQH_WASATIYYAH_DATA = {
       "origNum": 44,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s4",
-      "text": "Rujuk kitab kami: *Fī Fiqh al-Awlawiyyāt* dan kitab kami *al-Ṣaḥwah al-Islāmiyyah bayna al-Juḥūd wa al-Taṭarruf*, terbitan Maktabah Wahbah di Kaherah.",
+      "text": "Rujuk buku kami: *Fī Fiqh al-Awlawiyyāt* dan buku kami *al-Ṣaḥwah al-Islāmiyyah bayna al-Juḥūd wa al-Taṭarruf*, terbitan Maktabah Wahbah di Kaherah.",
       "ar": "رَاجِعْ: كِتَابَنَا (فِي فِقْهِ الأَوْلَوِيَّاتِ) وَكِتَابَنَا (الصَّحْوَةُ الإِسْلَامِيَّةُ بَيْنَ الجُحُودِ وَالتَّطَرُّفِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ.",
-      "bm": "Rujuk kitab kami: *Fī Fiqh al-Awlawiyyāt* dan kitab kami *al-Ṣaḥwah al-Islāmiyyah bayna al-Juḥūd wa al-Taṭarruf*, terbitan Maktabah Wahbah di Kaherah."
+      "bm": "Rujuk buku kami: *Fī Fiqh al-Awlawiyyāt* dan buku kami *al-Ṣaḥwah al-Islāmiyyah bayna al-Juḥūd wa al-Taṭarruf*, terbitan Maktabah Wahbah di Kaherah."
     },
     {
       "num": 234,
       "origNum": 45,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s4",
-      "text": "Lihat mengenai fiqh perubahan dalam kitab kami: *al-Ḥall al-Islāmī Farīḍah wa Ḍarūrah*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut.",
+      "text": "Lihat mengenai fiqh perubahan dalam buku kami: *al-Ḥall al-Islāmī Farīḍah wa Ḍarūrah*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut.",
       "ar": "انْظُرْ فِي فِقْهِ التَّغْيِيرِ كِتَابَنَا: (الحَلُّ الإِسْلَامِيُّ فَرِيضَةٌ وَضَرُورَةٌ) نَشْرُ مَكْتَبَةِ وَهْبَةَ بِالقَاهِرَةِ، وَمُؤَسَّسَةِ الرِّسَالَةِ فِي بَيْرُوتَ.",
-      "bm": "Lihat mengenai fiqh perubahan dalam kitab kami: *al-Ḥall al-Islāmī Farīḍah wa Ḍarūrah*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut."
+      "bm": "Lihat mengenai fiqh perubahan dalam buku kami: *al-Ḥall al-Islāmī Farīḍah wa Ḍarūrah*, terbitan Maktabah Wahbah di Kaherah dan Mu’assasah al-Risālah di Beirut."
     },
     {
       "num": 235,
       "origNum": 46,
       "section": "Bab 8 · الْفَصْلُ الثَّامِنُ وَالْخَاتِمَةُ",
       "subId": "b8-s4",
-      "text": "Lihat kitab kami: *Thaqāfatunā al-‘Arabiyyah al-Islāmiyyah bayna al-Aṣālah wa al-Mu‘āṣarah*, terbitan Maktabah Wahbah; serta bab *Aṣālah lā Raj‘iyyah wa Taḥdīts lā Taghrīb* dalam kitab kami *Bayyināt al-Ḥall al-Islāmī*, cetakan Mu’assasah al-Risālah dan Maktabah Wahbah.",
+      "text": "Lihat buku kami: *Thaqāfatunā al-‘Arabiyyah al-Islāmiyyah bayna al-Aṣālah wa al-Mu‘āṣarah*, terbitan Maktabah Wahbah; serta bab *Aṣālah lā Raj‘iyyah wa Taḥdīts lā Taghrīb* dalam buku kami *Bayyināt al-Ḥall al-Islāmī*, cetakan Mu’assasah al-Risālah dan Maktabah Wahbah.",
       "ar": "انْظُرْ: كِتَابَنَا (ثَقَافَتُنَا العَرَبِيَّةُ الإِسْلَامِيَّةُ بَيْنَ الأَصَالَةِ وَالمُعَاصَرَةِ) نَشْرُ مَكْتَبَةِ وَهْبَةَ، وَفَصْلَ (أَصَالَةٌ لَا رَجْعِيَّةٌ وَتَحْدِيثٌ لَا تَغْرِيبٌ) مِنْ كِتَابِنَا (بَيِّنَاتُ الحَلِّ الإِسْلَامِيِّ) طَبْعَةُ مُؤَسَّسَةِ الرِّسَالَةِ وَمَكْتَبَةِ وَهْبَةَ.",
-      "bm": "Lihat kitab kami: *Thaqāfatunā al-‘Arabiyyah al-Islāmiyyah bayna al-Aṣālah wa al-Mu‘āṣarah*, terbitan Maktabah Wahbah; serta bab *Aṣālah lā Raj‘iyyah wa Taḥdīts lā Taghrīb* dalam kitab kami *Bayyināt al-Ḥall al-Islāmī*, cetakan Mu’assasah al-Risālah dan Maktabah Wahbah."
+      "bm": "Lihat buku kami: *Thaqāfatunā al-‘Arabiyyah al-Islāmiyyah bayna al-Aṣālah wa al-Mu‘āṣarah*, terbitan Maktabah Wahbah; serta bab *Aṣālah lā Raj‘iyyah wa Taḥdīts lā Taghrīb* dalam buku kami *Bayyināt al-Ḥall al-Islāmī*, cetakan Mu’assasah al-Risālah dan Maktabah Wahbah."
     }
   ],
   "scholars": [
     {
       "era": "moden",
       "dates": "1926–2022 M",
-      "citations": "Pengarang Keseluruhan Kitab",
+      "citations": "Pengarang Keseluruhan Buku",
       "nameAr": "الْعَلَّامَةُ أ.د. يُوسُفُ الْقَرَضَاوِيُّ",
       "name": "Prof. Dr. Yūsuf al-Qaraḍāwī",
       "field": "Fiqh Kontemporari, Maqāṣid al-Syarī‘ah, Wasaṭiyyah & Tajdīd",

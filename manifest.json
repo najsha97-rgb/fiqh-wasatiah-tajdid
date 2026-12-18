@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Fiqh al-Wasaṭiyyah wa al-Tajdīd · فِقْهُ الْوَسَطِيَّةِ وَالتَّجْدِيدِ",
   "short_name": "Fiqh Wasatiah",
-  "description": "Aplikasi Web Progresif (PWA) dwibahasa Arab-Melayu bagi kitab Fiqh al-Wasaṭiyyah al-Islāmiyyah wa al-Tajdīd: Ma‘ālim wa Manārāt karya Prof. Dr. Yūsuf al-Qaraḍāwī rahimahullah (211 halaman).",
+  "description": "Aplikasi Web Progresif (PWA) dwibahasa Arab-Melayu bagi buku Fiqh al-Wasaṭiyyah al-Islāmiyyah wa al-Tajdīd: Ma‘ālim wa Manārāt karya Prof. Dr. Yūsuf al-Qaraḍāwī rahimahullah (211 halaman).",
   "start_url": "./",
   "display": "standalone",
   "orientation": "any",
