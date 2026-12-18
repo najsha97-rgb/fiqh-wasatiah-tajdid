@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fiqh-wasatiyyah-v4-r2-pbi-buku';
+const CACHE_NAME = 'fiqh-wasatiyyah-v5-wasatiyyah';
 const CORE_ASSETS = [
   './',
   './index.html',

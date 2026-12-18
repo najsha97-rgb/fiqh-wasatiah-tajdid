@@ -184,7 +184,7 @@ window.FIQH_WASATIYYAH_DATA = {
     "title": "Sumbangan Fiqh al-Wasaṭiyyah wa al-Tajdīd kepada Ummah Fadhilah (UM), Kuasa Nasional (KN) & Peradaban Baru Islam (PBI)",
     "subtitle": "Pemetaan Strategik 9 Bahagian (Mukadimah & Bab 1–8)",
     "positioning": {
-      "heading": "Kedudukan Kitab dalam Pembinaan Fikrah Wasatiah Sejagat",
+      "heading": "Kedudukan Buku dalam Pembinaan Fikrah Wasatiah Sejagat",
       "paragraphs": [
         "*Fiqh al-Wasaṭiyyah al-Islāmiyyah wa al-Tajdīd* menjadi kompas ilmiah dan strategik yang menyatukan keaslian nas (*thawābit*) dengan keanjalan ijtihad semasa (*mutaghayyirāt*).",
         "Ia mengawal gerakan pembinaan Ummah Fadhilah dan Peradaban Baru Islam daripada dua ancaman kembar: kejumudan golongan melampau (*al-ghuluw*) dan kecairan identiti golongan sekular (*al-tasayyub*)."
@@ -223,7 +223,14 @@ window.FIQH_WASATIYYAH_DATA = {
       "Tegakkan kefahaman Islam yang syamil dan seimbang antara tuntutan rohani dengan tanggungjawab memakmurkan bumi.",
       "Bezakan secara tegas antara perkara dasar yang tetap (*thawābit*) dengan wasilah serta cabang fiqh yang berubah (*mutaghayyirāt*).",
       "Amalkan manhaj *al-taysīr* dalam fatwa, *al-tabsyīr* dalam dakwah, dan *al-tadarruj* dalam membina perubahan masyarakat."
-    ]
+    ],
+    "wasatiyyah": {
+      "heading": "Sumbangan Buku kepada Konsep Wasaṭiyyah",
+      "paragraphs": [
+        "Dalam menghuraikan konsep *wasaṭiyyah*, buku *Fiqh al-Wasaṭiyyah al-Islāmiyyah wa al-Tajdīd* menempati kedudukan sebagai risalah metodologi (*manhajī*) yang mengangkat istilah pertengahan daripada sekadar ungkapan akhlak umum kepada kerangka fiqh kontemporari yang berdisiplin. Prof. Dr. Yūsuf al-Qaraḍāwī mengintegrasikan prinsip kesederhanaan, keadilan (*al-‘adl*), kemudahan syarak (*al-taysīr*), dan pertimbangan realiti (*fiqh al-wāqi‘*) dalam 30 mercu tanda operasional yang menolak kedua-dua ekstrem: kekakuan kelompok melampau (*al-ghuluw*) dan kecairan identiti kelompok sekular (*al-tasayyub*).",
+        "Keistimewaan utama buku ini ialah gandingan langsung antara *wasaṭiyyah* dengan *tajdīd* — membuktikan bahawa pembaharuan Islam bukanlah meminda nas atau mengorbankan prinsip tetap (*thawābit*), melainkan menghidupkan ijtihad pada perkara yang berubah (*mutaghayyirāt*), menyaring manfaat tamadun moden secara kritis, serta menyuburkan *al-ta‘āruf* dan rahmat sejagat bagi membina Ummah Fadhilah, Kuasa Nasional, dan Peradaban Baru Islam."
+      ]
+    }
   },
   "chapters": [
     {
