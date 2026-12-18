@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fiqh-wasatiyyah-v5-wasatiyyah-infaq';
+const CACHE_NAME = 'fiqh-wasatiyyah-v5-wasatiyyah-infaq-v2';
 const CORE_ASSETS = [
   './images/qr-infaq-duitnow.jpg',
   './',
